@@ -820,7 +820,7 @@
     e.hidden = !t;
   }
   var cfg = null, tsListo = null, tsId = null, tsCb = null;
-  function verificacion() {
+  function verificacion(boton) {
     if (LOCAL || /^(localhost|127\.)/.test(location.hostname)) return Promise.resolve(null);
     cfg = cfg || fetch("/api/config").then(function(r) {
       return r.ok ? r.json() : {};
@@ -834,25 +834,6 @@
         s.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
         s.async = true;
         s.onload = function() {
-          var caja = d.createElement("div");
-          caja.className = "verificacion";
-          raiz.appendChild(caja);
-          tsId = window.turnstile.render(caja, {
-            sitekey: c.turnstile,
-            appearance: "interaction-only",
-            execution: "execute",
-            language: d.documentElement.lang || "es",
-            callback: function(tk) {
-              var f = tsCb;
-              tsCb = null;
-              if (f) f(tk);
-            },
-            "error-callback": function() {
-              var f = tsCb;
-              tsCb = null;
-              if (f) f("");
-            }
-          });
           ok();
         };
         s.onerror = function() {
@@ -863,8 +844,34 @@
       });
       return tsListo.then(function() {
         return new Promise(function(ok) {
+          if (tsId !== null) {
+            try {
+              window.turnstile.remove(tsId);
+            } catch (e) {}
+          }
+          var vieja = d.querySelector(".verificacion");
+          if (vieja) vieja.remove();
+          var caja = d.createElement("div");
+          caja.className = "verificacion";
+          if (boton && boton.parentNode) boton.parentNode.insertBefore(caja, boton.nextSibling); else raiz.appendChild(caja);
           tsCb = ok;
-          window.turnstile.reset(tsId);
+          tsId = window.turnstile.render(caja, {
+            sitekey: c.turnstile,
+            appearance: "interaction-only",
+            execution: "execute",
+            language: d.documentElement.lang || "es",
+            callback: function(tk) {
+              var f = tsCb;
+              tsCb = null;
+              caja.remove();
+              if (f) f(tk);
+            },
+            "error-callback": function() {
+              var f = tsCb;
+              tsCb = null;
+              if (f) f("");
+            }
+          });
           window.turnstile.execute(tsId);
         });
       });
@@ -1041,7 +1048,7 @@
   $("on-crear").addEventListener("click", function() {
     var b = this;
     ocupado(b, true);
-    verificacion().then(function(tk) {
+    verificacion(b).then(function(tk) {
       return api("crear", {
         token: tk
       });
@@ -1343,7 +1350,7 @@
     }));
     var b = $(recuperar ? "on-recuperar" : "on-anotar");
     ocupado(b, true);
-    (recuperar ? Promise.resolve(null) : verificacion()).then(function(tk) {
+    (recuperar ? Promise.resolve(null) : verificacion(b)).then(function(tk) {
       return api(recuperar ? "recuperar" : "anotar", {
         codigo: codigo,
         nombre: n,

@@ -34,12 +34,7 @@ async function leerJson(req) {
   }
 }
 
-let ULTIMO_TS = "";
-
-const TOKEN_VACIO_MSG = "sin-token";
-
 async function turnstileOk(env, token) {
-  ULTIMO_TS = "";
   if (!env.TURNSTILE_SECRETO) return true;
   if (!token) return false;
   const f = new FormData;
@@ -50,9 +45,7 @@ async function turnstileOk(env, token) {
       method: "POST",
       body: f
     });
-    const j = await r.json();
-    ULTIMO_TS = (j["error-codes"] || []).join(",");
-    return !!j.success;
+    return !!(await r.json()).success;
   } catch (e) {
     return false;
   }
@@ -75,8 +68,7 @@ async function mensaje(req, env) {
   }, 400);
   if (!await turnstileOk(env, d.token)) return json({
     ok: false,
-    error: "verificacion",
-    motivo: ULTIMO_TS || TOKEN_VACIO_MSG
+    error: "verificacion"
   }, 403);
   await tablas(env.DB);
   await env.DB.prepare("INSERT INTO mensajes (fecha, tipo, herramienta, causa, mensaje, correo) VALUES (?, ?, ?, ?, ?, ?)").bind((new Date).toISOString(), d.tipo === "te-sirvio" ? "te-sirvio" : "escribinos", corto(d.herramienta) || null, corto(d.causa) || null, texto, correo || null).run();
@@ -583,8 +575,7 @@ async function sorteo(req, env, accion) {
   if (accion === "crear") {
     if (!await turnstileOk(env, b.token)) return json({
       ok: false,
-      error: "verificacion",
-      motivo: ULTIMO_TS || TOKEN_VACIO_MSG
+      error: "verificacion"
     }, 403);
     const dia = hoy();
     await db.prepare("INSERT INTO sorteos_dia (dia, n) VALUES (?, 1) ON CONFLICT (dia) DO UPDATE SET n = n + 1").bind(dia).run();
@@ -703,8 +694,7 @@ async function sorteo(req, env, accion) {
     if (accion === "anotar") {
       if (!await turnstileOk(env, b.token)) return json({
         ok: false,
-        error: "verificacion",
-        motivo: ULTIMO_TS || TOKEN_VACIO_MSG
+        error: "verificacion"
       }, 403);
       const rezagado = s.estado === "sorteado" && s.tarde;
       if (s.estado !== "abierto" && !rezagado) return json({

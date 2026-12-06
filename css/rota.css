@@ -165,3 +165,4 @@ button.ocupado{opacity:.6;cursor:progress}
   .cabecera .panel-herr .envoltura{max-width:714px}
   .panel-herr .grilla,[data-anuncio="columna"] .panel-herr .grilla{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+.gen-datos .campo + .gen-ayuda{margin-top:10px}

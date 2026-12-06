@@ -857,7 +857,7 @@
           tsCb = ok;
           tsId = window.turnstile.render(caja, {
             sitekey: c.turnstile,
-            appearance: "interaction-only",
+            appearance: "always",
             execution: "execute",
             language: d.documentElement.lang || "es",
             callback: function(tk) {
@@ -869,6 +869,13 @@
             "error-callback": function() {
               var f = tsCb;
               tsCb = null;
+              caja.remove();
+              if (f) f("");
+            },
+            "timeout-callback": function() {
+              var f = tsCb;
+              tsCb = null;
+              caja.remove();
               if (f) f("");
             }
           });

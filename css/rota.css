@@ -161,3 +161,7 @@ button.ocupado{opacity:.6;cursor:progress}
 #on-tarde-caja{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
 #on-tarde-caja[hidden]{display:none}
 .on-aviso-cambio{background:var(--bg);border-left:3px solid var(--acento);padding:10px 14px;font-size:15px;color:var(--tx);text-align:left;align-self:stretch;margin-bottom:8px!important}
+@media (min-width:1100px){
+  .cabecera .panel-herr .envoltura{max-width:714px}
+  .panel-herr .grilla,[data-anuncio="columna"] .panel-herr .grilla{grid-template-columns:repeat(2,minmax(0,1fr))}
+}

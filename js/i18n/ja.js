@@ -85,6 +85,7 @@ window.IM_DIC = {
   "Tiene 6 letras y números, por ejemplo K7M-42P.": "英数字 6 文字です。例：K7M-42P。",
   "No se pudo crear el sorteo": "抽選を作成できませんでした",
   "Armar equipos": "チームを作成",
+  "Salió": "結果",
   "Código QR de la ruleta": "ルーレットの QR コード",
   "Armar de nuevo": "作り直す",
   "1 repetido": "重複 1 件",
@@ -101,5 +102,8 @@ window.IM_DIC = {
   "Tu lugar se abrió desde otro teléfono": "別のスマートフォンで参加枠が開かれました",
   "Tinta y ámbar": "インクとアンバー",
   "Colores sobrios": "落ち着いた色",
-  Pastel: "パステル"
+  Pastel: "パステル",
+  Salieron: "結果",
+  "Ya salieron todos.": "全員が出ました。",
+  "Quedan {0} de {1}": "残り {0} / {1}"
 };

@@ -85,6 +85,7 @@ window.IM_DIC = {
   "Tiene 6 letras y números, por ejemplo K7M-42P.": "इसमें 6 अक्षर और अंक होते हैं, जैसे K7M-42P।",
   "No se pudo crear el sorteo": "ड्रॉ नहीं बनाया जा सका",
   "Armar equipos": "टीमें बनाएँ",
+  "Salió": "नतीजा",
   "Código QR de la ruleta": "चक्र का QR कोड",
   "Armar de nuevo": "फिर से बनाएँ",
   "1 repetido": "1 दोहराव",
@@ -101,5 +102,8 @@ window.IM_DIC = {
   "Tu lugar se abrió desde otro teléfono": "आपकी जगह दूसरे फ़ोन पर खोली गई",
   "Tinta y ámbar": "स्याही और अंबर",
   "Colores sobrios": "सादे रंग",
-  Pastel: "पेस्टल"
+  Pastel: "पेस्टल",
+  Salieron: "नतीजे",
+  "Ya salieron todos.": "सब निकल चुके हैं।",
+  "Quedan {0} de {1}": "{1} में से {0} बाकी"
 };

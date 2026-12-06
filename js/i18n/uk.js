@@ -85,6 +85,7 @@ window.IM_DIC = {
   "Tiene 6 letras y números, por ejemplo K7M-42P.": "У ньому 6 літер і цифр, наприклад K7M-42P.",
   "No se pudo crear el sorteo": "Не вдалося створити жеребкування",
   "Armar equipos": "Скласти команди",
+  "Salió": "Результат",
   "Código QR de la ruleta": "QR-код колеса",
   "Armar de nuevo": "Скласти заново",
   "1 repetido": "Повторів: 1",
@@ -101,5 +102,8 @@ window.IM_DIC = {
   "Tu lugar se abrió desde otro teléfono": "Ваше місце відкрили на іншому телефоні",
   "Tinta y ámbar": "Чорнило й бурштин",
   "Colores sobrios": "Стримані кольори",
-  Pastel: "Пастель"
+  Pastel: "Пастель",
+  Salieron: "Результати",
+  "Ya salieron todos.": "Випали вже всі.",
+  "Quedan {0} de {1}": "Залишилося {0} з {1}"
 };

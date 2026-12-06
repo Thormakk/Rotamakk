@@ -85,6 +85,7 @@ window.IM_DIC = {
   "Tiene 6 letras y números, por ejemplo K7M-42P.": "Má 6 písmen a číslic, například K7M-42P.",
   "No se pudo crear el sorteo": "Losování se nepodařilo vytvořit",
   "Armar equipos": "Vytvořit týmy",
+  "Salió": "Výsledek",
   "Código QR de la ruleta": "QR kód kola",
   "Armar de nuevo": "Vytvořit znovu",
   "1 repetido": "Opakování: 1",
@@ -101,5 +102,8 @@ window.IM_DIC = {
   "Tu lugar se abrió desde otro teléfono": "Vaše místo bylo otevřeno na jiném telefonu",
   "Tinta y ámbar": "Inkoust a jantar",
   "Colores sobrios": "Tlumené barvy",
-  Pastel: "Pastelové"
+  Pastel: "Pastelové",
+  Salieron: "Výsledky",
+  "Ya salieron todos.": "Už padli všichni.",
+  "Quedan {0} de {1}": "Zbývá {0} z {1}"
 };

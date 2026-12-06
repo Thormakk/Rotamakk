@@ -27,6 +27,8 @@
     }).filter(Boolean).slice(0, 500);
   }
   var op = {
+    sale: "si",
+    cantidad: 1,
     duracion: 5,
     sonido: "si",
     festejo: "si",
@@ -114,7 +116,22 @@
   if (cv) {
     var g = cv.getContext("2d"), ta = d.getElementById("r-opciones"), bGirar = d.getElementById("r-girar"), res = d.getElementById("r-resultado"), gan = d.getElementById("r-ganador"), cuenta = d.getElementById("r-cuenta");
     var PALETAS = [ [ "Tinta y ámbar", [ "#2A2723", "#C98A2E", "#4A433A", "#E2B676", "#6B4A1F", "#9C6B2E" ] ], [ "Colores vivos", [ "#D62828", "#F77F00", "#1D70B8", "#FCBF49", "#2A9D8F", "#7B2CBF" ] ], [ "Colores sobrios", [ "#1F3A5F", "#C98A2E", "#25503A", "#B8A27A", "#6E1E2B", "#4E5D6C" ] ], [ "Pastel", [ "#D9E6F2", "#F2E2C4", "#D8EBDD", "#F1D9DE", "#E3DCF0", "#F5E7CC" ] ] ];
-    var paleta = PALETAS[1][1], pi = 1, giro = 0, girando = false, items = [], gana = null;
+    var paleta = PALETAS[1][1], pi = 1, giro = 0, girando = false, items = [], gana = null, extra = [];
+    var NOMBRES = !!cv.closest("[data-nombres]"), todos = [], pendientes = [];
+    var tipo = d.getElementById("r-tipo"), bReponer = d.getElementById("r-reponer");
+    function quedan() {
+      var l = renglones(ta.value);
+      pendientes.forEach(function(p) {
+        var i = l.indexOf(p);
+        if (i >= 0) l.splice(i, 1);
+      });
+      return l;
+    }
+    function aplicarPendientes() {
+      if (!pendientes.length) return;
+      ta.value = quedan().join("\n");
+      pendientes = [];
+    }
     var puntero = d.getElementById("r-puntero"), tilt = 0, tiltVel = 0, tiltAnim = 0;
     function tarta(l) {
       return "conic-gradient(" + l.map(function(c, i) {
@@ -175,7 +192,7 @@
         g.closePath();
         g.fillStyle = col;
         g.fill();
-        if (gana !== null && i !== gana) {
+        if (gana !== null && i !== gana && extra.indexOf(i) < 0) {
           g.fillStyle = osc ? "rgba(20,18,15,.55)" : "rgba(242,239,232,.55)";
           g.fill();
         }
@@ -212,8 +229,9 @@
         }
         g.restore();
       }
-      if (gana !== null && gana < n) {
-        var g0 = giro - Math.PI / 2 + gana * paso;
+      if (gana !== null) [ gana ].concat(extra).forEach(function(q) {
+        if (q >= n) return;
+        var g0 = giro - Math.PI / 2 + q * paso;
         g.beginPath();
         g.moveTo(c, c);
         g.arc(c, c, R, g0, g0 + paso);
@@ -221,7 +239,7 @@
         g.strokeStyle = "#E8B878";
         g.lineWidth = 7;
         g.stroke();
-      }
+      });
       var lz = g.createRadialGradient(c - R * .29, c - R * .49, R * .1, c, c, R);
       lz.addColorStop(0, "rgba(255,255,255,.22)");
       lz.addColorStop(.55, "rgba(255,255,255,0)");
@@ -247,6 +265,11 @@
         g.fill();
       }
       if (cuenta) cuenta.textContent = n === 1 && !renglones(ta.value).length ? "" : n === 1 ? T("1 opción") : T("{0} opciones").replace("{0}", n);
+      if (NOMBRES) {
+        var q = quedan().length, faltan = todos.length && q < todos.length;
+        if (faltan && cuenta) cuenta.textContent = T("Quedan {0} de {1}").replace("{0}", q).replace("{1}", todos.length);
+        if (bReponer) bReponer.hidden = !faltan;
+      }
     }
     new MutationObserver(dibujar).observe(d.documentElement, {
       attributes: true,
@@ -283,8 +306,35 @@
         o.stop(audio.currentTime + .05);
       } catch (e) {}
     }
+    function mostrarSalidos(l) {
+      if (tipo) tipo.textContent = l.length > 1 ? T("Salieron") : T("Salió");
+      gan.textContent = l.join("\n");
+      res.hidden = false;
+      l.forEach(historial);
+      if (NOMBRES && op.sale === "si") pendientes = l.slice();
+    }
     function girar() {
       if (girando) return;
+      if (NOMBRES) {
+        aplicarPendientes();
+        items = renglones(ta.value);
+        if (!items.length && todos.length) {
+          gana = null;
+          extra = [];
+          dibujar();
+          if (tipo) tipo.textContent = T("Ya salieron todos.");
+          gan.textContent = "";
+          res.hidden = false;
+          return;
+        }
+        if (items.length === 1 && todos.length > 1) {
+          gana = 0;
+          extra = [];
+          mostrarSalidos(items.slice());
+          dibujar();
+          return;
+        }
+      }
       items = renglones(ta.value);
       if (items.length < 2) {
         ta.focus();
@@ -295,6 +345,7 @@
       bGirar.classList.add("girando");
       res.hidden = true;
       gana = null;
+      extra = [];
       var n = items.length, paso = 2 * Math.PI / n, elegido = azar(n);
       var dentro = (.2 + Math.random() * .6) * paso;
       var objetivo = -(elegido * paso + dentro), vueltas = 2 * Math.PI * (op.duracion + 2);
@@ -325,9 +376,14 @@
           girando = false;
           bGirar.disabled = false;
           bGirar.classList.remove("girando");
-          gan.textContent = items[elegido];
+          var cant = NOMBRES ? Math.min(op.cantidad | 0 || 1, items.length) : 1;
+          extra = mezclar(items.map(function(_, i) {
+            return i;
+          }).filter(function(i) {
+            return i !== elegido;
+          })).slice(0, cant - 1);
           gan.dataset.i = elegido;
-          res.hidden = false;
+          dibujar();
           gan.animate && !quieto && gan.animate([ {
             opacity: 0,
             transform: "translateY(8px) scale(.96)"
@@ -338,7 +394,10 @@
             duration: 460,
             easing: "cubic-bezier(.22,.8,.25,1)"
           });
-          historial(items[elegido]);
+          mostrarSalidos([ elegido ].concat(extra).map(function(i) {
+            return items[i];
+          }));
+          dibujar();
           if (op.festejo === "si") confeti(paleta.concat([ "#B8741A", "#E8B878" ]));
           if (!d.fullscreenElement) res.scrollIntoView({
             block: "nearest",
@@ -362,15 +421,63 @@
     ta.addEventListener("input", function() {
       res.hidden = true;
       gana = null;
+      extra = [];
+      if (NOMBRES) {
+        todos = renglones(ta.value);
+        pendientes = [];
+      }
       dibujar();
     });
     function bot(id, f) {
       var b = d.getElementById(id);
       if (b) b.addEventListener("click", function() {
+        aplicarPendientes();
         ta.value = f(renglones(ta.value)).join("\n");
+        if (NOMBRES && id === "r-vaciar") todos = [];
         res.hidden = true;
         gana = null;
+        extra = [];
         dibujar();
+      });
+    }
+    if (bReponer) bReponer.addEventListener("click", function() {
+      ta.value = todos.join("\n");
+      pendientes = [];
+      res.hidden = true;
+      gana = null;
+      extra = [];
+      dibujar();
+    });
+    var bOrden = d.getElementById("r-orden"), oCaja = d.getElementById("r-orden-caja"), oLista = d.getElementById("r-orden-lista");
+    if (bOrden && oCaja) {
+      bOrden.addEventListener("click", function() {
+        var l = quedan();
+        if (!l.length) {
+          ta.focus();
+          return;
+        }
+        oLista.innerHTML = "";
+        mezclar(l).forEach(function(t) {
+          var li = d.createElement("li");
+          li.textContent = t;
+          oLista.appendChild(li);
+        });
+        oCaja.hidden = false;
+        oCaja.scrollIntoView({
+          block: "nearest",
+          behavior: "smooth"
+        });
+      });
+      d.getElementById("r-orden-copiar").addEventListener("click", function() {
+        var b = this, t = b.textContent, txt = Array.prototype.map.call(oLista.children, function(li, i) {
+          return i + 1 + ". " + li.textContent;
+        }).join("\n");
+        (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(function() {
+          b.textContent = T("Copiado");
+          setTimeout(function() {
+            b.textContent = t;
+          }, 2200);
+        }, function() {});
       });
     }
     bot("r-mezclar", mezclar);
@@ -465,6 +572,7 @@
         if (bp) bp.click();
       } catch (e) {}
     }
+    if (NOMBRES) todos = renglones(ta.value);
     if (d.fonts && d.fonts.ready) d.fonts.ready.then(dibujar);
     dibujar();
   }

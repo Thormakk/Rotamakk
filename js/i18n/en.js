@@ -85,6 +85,7 @@ window.IM_DIC = {
   "Tiene 6 letras y números, por ejemplo K7M-42P.": "It has 6 letters and numbers, for example K7M-42P.",
   "No se pudo crear el sorteo": "Couldn't create the draw",
   "Armar equipos": "Make teams",
+  "Salió": "Result",
   "Código QR de la ruleta": "Wheel QR code",
   "Armar de nuevo": "Make teams again",
   "1 repetido": "1 duplicate",
@@ -101,5 +102,8 @@ window.IM_DIC = {
   "Tu lugar se abrió desde otro teléfono": "Your spot was opened on another phone",
   "Tinta y ámbar": "Ink and amber",
   "Colores sobrios": "Muted colors",
-  Pastel: "Pastel"
+  Pastel: "Pastel",
+  Salieron: "Results",
+  "Ya salieron todos.": "Everyone has come up.",
+  "Quedan {0} de {1}": "{0} of {1} left"
 };

@@ -85,6 +85,7 @@ window.IM_DIC = {
   "Tiene 6 letras y números, por ejemplo K7M-42P.": "Terdiri dari 6 huruf dan angka, misalnya K7M-42P.",
   "No se pudo crear el sorteo": "Undian tidak dapat dibuat",
   "Armar equipos": "Buat tim",
+  "Salió": "Hasil",
   "Código QR de la ruleta": "Kode QR roda",
   "Armar de nuevo": "Buat ulang",
   "1 repetido": "1 duplikat",
@@ -101,5 +102,8 @@ window.IM_DIC = {
   "Tu lugar se abrió desde otro teléfono": "Tempat Anda dibuka di ponsel lain",
   "Tinta y ámbar": "Tinta dan amber",
   "Colores sobrios": "Warna kalem",
-  Pastel: "Pastel"
+  Pastel: "Pastel",
+  Salieron: "Hasil",
+  "Ya salieron todos.": "Semua sudah keluar.",
+  "Quedan {0} de {1}": "Tersisa {0} dari {1}"
 };

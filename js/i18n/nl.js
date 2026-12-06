@@ -85,6 +85,7 @@ window.IM_DIC = {
   "Tiene 6 letras y números, por ejemplo K7M-42P.": "Hij heeft 6 letters en cijfers, bijvoorbeeld K7M-42P.",
   "No se pudo crear el sorteo": "Kan de loting niet maken",
   "Armar equipos": "Teams maken",
+  "Salió": "Uitslag",
   "Código QR de la ruleta": "QR-code van het rad",
   "Armar de nuevo": "Opnieuw maken",
   "1 repetido": "1 dubbele",
@@ -101,5 +102,8 @@ window.IM_DIC = {
   "Tu lugar se abrió desde otro teléfono": "Je plek is op een andere telefoon geopend",
   "Tinta y ámbar": "Inkt en amber",
   "Colores sobrios": "Ingetogen kleuren",
-  Pastel: "Pastel"
+  Pastel: "Pastel",
+  Salieron: "Uitslagen",
+  "Ya salieron todos.": "Iedereen is al gekozen.",
+  "Quedan {0} de {1}": "Nog {0} van {1}"
 };

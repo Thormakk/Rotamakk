@@ -85,6 +85,7 @@ window.IM_DIC = {
   "Tiene 6 letras y números, por ejemplo K7M-42P.": "Den har 6 bokstäver och siffror, till exempel K7M-42P.",
   "No se pudo crear el sorteo": "Det gick inte att skapa dragningen",
   "Armar equipos": "Skapa lag",
+  "Salió": "Resultat",
   "Código QR de la ruleta": "Hjulets QR-kod",
   "Armar de nuevo": "Skapa igen",
   "1 repetido": "1 dubblett",
@@ -101,5 +102,8 @@ window.IM_DIC = {
   "Tu lugar se abrió desde otro teléfono": "Din plats har öppnats på en annan telefon",
   "Tinta y ámbar": "Bläck och bärnsten",
   "Colores sobrios": "Dämpade färger",
-  Pastel: "Pastell"
+  Pastel: "Pastell",
+  Salieron: "Resultat",
+  "Ya salieron todos.": "Alla har kommit ut.",
+  "Quedan {0} de {1}": "{0} av {1} kvar"
 };

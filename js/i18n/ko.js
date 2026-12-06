@@ -85,6 +85,7 @@ window.IM_DIC = {
   "Tiene 6 letras y números, por ejemplo K7M-42P.": "영문자와 숫자 6자입니다. 예: K7M-42P.",
   "No se pudo crear el sorteo": "추첨을 만들지 못했습니다",
   "Armar equipos": "팀 만들기",
+  "Salió": "결과",
   "Código QR de la ruleta": "룰렛 QR 코드",
   "Armar de nuevo": "다시 만들기",
   "1 repetido": "중복 1건",
@@ -101,5 +102,8 @@ window.IM_DIC = {
   "Tu lugar se abrió desde otro teléfono": "다른 휴대폰에서 자리가 열렸습니다",
   "Tinta y ámbar": "잉크와 호박색",
   "Colores sobrios": "차분한 색",
-  Pastel: "파스텔"
+  Pastel: "파스텔",
+  Salieron: "결과",
+  "Ya salieron todos.": "모두 뽑혔습니다.",
+  "Quedan {0} de {1}": "{1}명 중 {0}명 남음"
 };

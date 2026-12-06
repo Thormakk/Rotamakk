@@ -85,6 +85,7 @@ window.IM_DIC = {
   "Tiene 6 letras y números, por ejemplo K7M-42P.": "В нём 6 букв и цифр, например K7M-42P.",
   "No se pudo crear el sorteo": "Не удалось создать жеребьёвку",
   "Armar equipos": "Составить команды",
+  "Salió": "Результат",
   "Código QR de la ruleta": "QR-код колеса",
   "Armar de nuevo": "Составить заново",
   "1 repetido": "Повторов: 1",
@@ -101,5 +102,8 @@ window.IM_DIC = {
   "Tu lugar se abrió desde otro teléfono": "Ваше место открыли на другом телефоне",
   "Tinta y ámbar": "Чернила и янтарь",
   "Colores sobrios": "Сдержанные цвета",
-  Pastel: "Пастель"
+  Pastel: "Пастель",
+  Salieron: "Результаты",
+  "Ya salieron todos.": "Выпали уже все.",
+  "Quedan {0} de {1}": "Осталось {0} из {1}"
 };

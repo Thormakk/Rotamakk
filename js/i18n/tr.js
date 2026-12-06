@@ -85,6 +85,7 @@ window.IM_DIC = {
   "Tiene 6 letras y números, por ejemplo K7M-42P.": "6 harf ve rakamdan oluşur, örneğin K7M-42P.",
   "No se pudo crear el sorteo": "Çekiliş oluşturulamadı",
   "Armar equipos": "Takım oluştur",
+  "Salió": "Sonuç",
   "Código QR de la ruleta": "Çarkın QR kodu",
   "Armar de nuevo": "Yeniden oluştur",
   "1 repetido": "1 tekrar",
@@ -101,5 +102,8 @@ window.IM_DIC = {
   "Tu lugar se abrió desde otro teléfono": "Yeriniz başka bir telefonda açıldı",
   "Tinta y ámbar": "Mürekkep ve kehribar",
   "Colores sobrios": "Sade renkler",
-  Pastel: "Pastel"
+  Pastel: "Pastel",
+  Salieron: "Sonuçlar",
+  "Ya salieron todos.": "Herkes çıktı.",
+  "Quedan {0} de {1}": "{1} kişiden {0} kişi kaldı"
 };

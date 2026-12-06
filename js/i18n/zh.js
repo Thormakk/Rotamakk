@@ -85,6 +85,7 @@ window.IM_DIC = {
   "Tiene 6 letras y números, por ejemplo K7M-42P.": "由 6 个字母和数字组成，例如 K7M-42P。",
   "No se pudo crear el sorteo": "无法创建抽签",
   "Armar equipos": "生成队伍",
+  "Salió": "结果",
   "Código QR de la ruleta": "转盘的二维码",
   "Armar de nuevo": "重新生成",
   "1 repetido": "1 个重复",
@@ -101,5 +102,8 @@ window.IM_DIC = {
   "Tu lugar se abrió desde otro teléfono": "你的位置在另一部手机上被打开了",
   "Tinta y ámbar": "墨色与琥珀",
   "Colores sobrios": "素雅配色",
-  Pastel: "粉彩"
+  Pastel: "粉彩",
+  Salieron: "结果",
+  "Ya salieron todos.": "所有人都已抽出。",
+  "Quedan {0} de {1}": "还剩 {0} / {1}"
 };

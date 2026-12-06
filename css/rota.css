@@ -76,7 +76,7 @@
 .on-resultado{text-align:center;padding:18px 0 6px;display:flex;flex-direction:column;gap:6px;align-items:center}
 .on-resultado .rr-ganador{color:var(--acento);font-size:clamp(46px,7vw,72px)}
 [data-vista="yo"] > .on-link{margin-top:20px}
-button.ocupado{opacity:.6;cursor:progress}
+button.ocupado{opacity:.85;cursor:progress}
 .on-caja .verificacion:empty{display:none}
 .on-caja .verificacion{margin-top:14px}
 @media (max-width:700px){
@@ -166,3 +166,7 @@ button.ocupado{opacity:.6;cursor:progress}
   .panel-herr .grilla,[data-anuncio="columna"] .panel-herr .grilla{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 .gen-datos .campo + .gen-ayuda{margin-top:10px}
+button.ocupado{position:relative;-webkit-text-fill-color:transparent}
+button.ocupado::after{content:"";position:absolute;left:50%;top:50%;width:18px;height:18px;margin:-9px 0 0 -9px;border:2px solid currentColor;border-left-color:transparent;border-radius:50%;animation:giro-ocupado .8s linear infinite}
+@keyframes giro-ocupado{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){button.ocupado::after{animation-duration:2.4s}}

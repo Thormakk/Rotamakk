@@ -810,6 +810,7 @@
     raiz.querySelectorAll(".on-vista").forEach(function(x) {
       x.hidden = x.dataset.vista !== v;
     });
+    if (BOTON_DE[v]) preparar($(BOTON_DE[v]));
     raiz.querySelectorAll(".on-cod2").forEach(function(x) {
       x.textContent = codigo ? lindo(codigo) : "";
     });
@@ -819,8 +820,12 @@
     e.textContent = t;
     e.hidden = !t;
   }
-  var cfg = null, tsListo = null, tsId = null, tsCb = null;
-  function verificacion(boton) {
+  var cfg = null, tsListo = null, pre = null;
+  var BOTON_DE = {
+    inicio: "on-crear",
+    anotar: "on-anotar"
+  };
+  function cargarTs() {
     if (LOCAL || /^(localhost|127\.)/.test(location.hostname)) return Promise.resolve(null);
     cfg = cfg || fetch("/api/config").then(function(r) {
       return r.ok ? r.json() : {};
@@ -843,45 +848,67 @@
         d.head.appendChild(s);
       });
       return tsListo.then(function() {
-        return new Promise(function(ok) {
-          if (tsId !== null) {
-            try {
-              window.turnstile.remove(tsId);
-            } catch (e) {}
+        return c;
+      });
+    });
+  }
+  function descartar(p) {
+    if (!p) return;
+    p.usado = true;
+    if (p.id != null) {
+      try {
+        window.turnstile.remove(p.id);
+      } catch (e) {}
+    }
+    if (p.caja) p.caja.remove();
+    if (pre === p) pre = null;
+  }
+  function preparar(boton) {
+    if (pre && pre.boton === boton && !pre.usado) return pre;
+    descartar(pre);
+    var p = {
+      boton: boton,
+      usado: false,
+      id: null,
+      caja: null
+    };
+    p.prom = cargarTs().then(function(c) {
+      if (!c || p.usado) return null;
+      return new Promise(function(ok) {
+        var caja = d.createElement("div");
+        caja.className = "verificacion";
+        p.caja = caja;
+        boton.parentNode.insertBefore(caja, boton.nextSibling);
+        p.id = window.turnstile.render(caja, {
+          sitekey: c.turnstile,
+          appearance: "interaction-only",
+          language: d.documentElement.lang || "es",
+          callback: function(tk) {
+            ok(tk);
+          },
+          "error-callback": function() {
+            ok("");
+            return true;
+          },
+          "timeout-callback": function() {
+            ok("");
+          },
+          "expired-callback": function() {
+            if (!p.usado) descartar(p);
           }
-          var vieja = d.querySelector(".verificacion");
-          if (vieja) vieja.remove();
-          var caja = d.createElement("div");
-          caja.className = "verificacion";
-          if (boton && boton.parentNode) boton.parentNode.insertBefore(caja, boton.nextSibling); else raiz.appendChild(caja);
-          tsCb = ok;
-          tsId = window.turnstile.render(caja, {
-            sitekey: c.turnstile,
-            appearance: "always",
-            execution: "execute",
-            language: d.documentElement.lang || "es",
-            callback: function(tk) {
-              var f = tsCb;
-              tsCb = null;
-              caja.remove();
-              if (f) f(tk);
-            },
-            "error-callback": function() {
-              var f = tsCb;
-              tsCb = null;
-              caja.remove();
-              if (f) f("");
-            },
-            "timeout-callback": function() {
-              var f = tsCb;
-              tsCb = null;
-              caja.remove();
-              if (f) f("");
-            }
-          });
-          window.turnstile.execute(tsId);
         });
       });
+    }, function() {
+      return "";
+    });
+    pre = p;
+    return p;
+  }
+  function verificacion(boton) {
+    var p = preparar(boton);
+    return p.prom.then(function(tk) {
+      descartar(p);
+      return tk;
     });
   }
   function api(accion, datos) {
@@ -1436,5 +1463,5 @@
   try {
     ultimo = localStorage.getItem("rotamakk-sorteo-ultimo") || "";
   } catch (e) {}
-  if (q.length === 6) entrar(q); else if (ultimo && (guardado(ultimo).admin || guardado(ultimo).llave)) entrar(ultimo);
+  if (q.length === 6) entrar(q); else if (ultimo && (guardado(ultimo).admin || guardado(ultimo).llave)) entrar(ultimo); else preparar($("on-crear"));
 })();

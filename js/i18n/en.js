@@ -106,6 +106,8 @@ window.IM_DIC = {
   "Colores sobrios": "Muted colors",
   Pastel: "Pastel",
   Salieron: "Results",
+  "Quedó": "Remaining",
+  Quedaron: "Remaining",
   "Quedan {0} de {1}": "{0} of {1} left",
   "Ya salieron todos.": "Everyone has come up.",
   "La primera columna del archivo está vacía.": "The first column of the file is empty.",

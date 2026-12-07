@@ -306,8 +306,8 @@
         o.stop(audio.currentTime + .05);
       } catch (e) {}
     }
-    function mostrarSalidos(l) {
-      if (tipo) tipo.textContent = l.length > 1 ? T("Salieron") : T("Salió");
+    function mostrarSalidos(l, sinSorteo) {
+      if (tipo) tipo.textContent = sinSorteo ? l.length > 1 ? T("Quedaron") : T("Quedó") : l.length > 1 ? T("Salieron") : T("Salió");
       gan.textContent = l.join("\n");
       res.hidden = false;
       l.forEach(historial);
@@ -333,7 +333,7 @@
           extra = items.map(function(_, i) {
             return i;
           }).slice(1);
-          mostrarSalidos(items.slice());
+          mostrarSalidos(items.slice(), true);
           dibujar();
           return;
         }

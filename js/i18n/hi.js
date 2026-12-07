@@ -106,6 +106,8 @@ window.IM_DIC = {
   "Colores sobrios": "सादे रंग",
   Pastel: "पेस्टल",
   Salieron: "नतीजे",
+  "Quedó": "बचा",
+  Quedaron: "बचे",
   "Quedan {0} de {1}": "{1} में से {0} बाकी",
   "Ya salieron todos.": "सब निकल चुके हैं।",
   "La primera columna del archivo está vacía.": "फ़ाइल का पहला कॉलम खाली है।",

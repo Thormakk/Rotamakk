@@ -106,6 +106,8 @@ window.IM_DIC = {
   "Colores sobrios": "Tlmené farby",
   Pastel: "Pastelové",
   Salieron: "Výsledky",
+  "Quedó": "Zostáva",
+  Quedaron: "Zostávajú",
   "Quedan {0} de {1}": "Zostáva {0} z {1}",
   "Ya salieron todos.": "Už padli všetci.",
   "La primera columna del archivo está vacía.": "Prvý stĺpec súboru je prázdny.",

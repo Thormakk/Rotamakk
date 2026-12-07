@@ -106,6 +106,8 @@ window.IM_DIC = {
   "Colores sobrios": "Dämpade färger",
   Pastel: "Pastell",
   Salieron: "Resultat",
+  "Quedó": "Kvar",
+  Quedaron: "Kvar",
   "Quedan {0} de {1}": "{0} av {1} kvar",
   "Ya salieron todos.": "Alla har kommit ut.",
   "La primera columna del archivo está vacía.": "Den första kolumnen i filen är tom.",

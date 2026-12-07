@@ -106,6 +106,8 @@ window.IM_DIC = {
   "Colores sobrios": "Sade renkler",
   Pastel: "Pastel",
   Salieron: "Sonuçlar",
+  "Quedó": "Kalan",
+  Quedaron: "Kalanlar",
   "Quedan {0} de {1}": "{1} kişiden {0} kişi kaldı",
   "Ya salieron todos.": "Herkes çıktı.",
   "La primera columna del archivo está vacía.": "Dosyanın ilk sütunu boş.",

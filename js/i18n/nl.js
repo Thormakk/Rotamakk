@@ -106,6 +106,8 @@ window.IM_DIC = {
   "Colores sobrios": "Ingetogen kleuren",
   Pastel: "Pastel",
   Salieron: "Uitslagen",
+  "Quedó": "Over",
+  Quedaron: "Over",
   "Quedan {0} de {1}": "Nog {0} van {1}",
   "Ya salieron todos.": "Iedereen is al gekozen.",
   "La primera columna del archivo está vacía.": "De eerste kolom van het bestand is leeg.",

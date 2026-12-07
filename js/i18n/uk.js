@@ -106,6 +106,8 @@ window.IM_DIC = {
   "Colores sobrios": "Стримані кольори",
   Pastel: "Пастель",
   Salieron: "Результати",
+  "Quedó": "Залишився",
+  Quedaron: "Залишилися",
   "Quedan {0} de {1}": "Залишилося {0} з {1}",
   "Ya salieron todos.": "Випали вже всі.",
   "La primera columna del archivo está vacía.": "Перший стовпець файлу порожній.",

@@ -106,6 +106,8 @@ window.IM_DIC = {
   "Colores sobrios": "차분한 색",
   Pastel: "파스텔",
   Salieron: "결과",
+  "Quedó": "남은 이름",
+  Quedaron: "남은 이름",
   "Quedan {0} de {1}": "{1}명 중 {0}명 남음",
   "Ya salieron todos.": "모두 뽑혔습니다.",
   "La primera columna del archivo está vacía.": "파일의 첫 번째 열은 비어 있습니다.",

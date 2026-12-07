@@ -106,6 +106,8 @@ window.IM_DIC = {
   "Colores sobrios": "素雅配色",
   Pastel: "粉彩",
   Salieron: "结果",
+  "Quedó": "剩下",
+  Quedaron: "剩下",
   "Quedan {0} de {1}": "还剩 {0} / {1}",
   "Ya salieron todos.": "所有人都已抽出。",
   "La primera columna del archivo está vacía.": "文件的第一列为空。",

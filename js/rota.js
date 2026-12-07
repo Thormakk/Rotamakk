@@ -380,11 +380,21 @@
           bGirar.disabled = false;
           bGirar.classList.remove("girando");
           var cant = NOMBRES ? Math.min(op.cantidad | 0 || 1, items.length) : 1;
-          extra = mezclar(items.map(function(_, i) {
-            return i;
-          }).filter(function(i) {
-            return i !== elegido;
-          })).slice(0, cant - 1);
+          var punta = elegido * paso + dentro, vuelta = 2 * Math.PI;
+          extra = items.map(function(_, i) {
+            var dd = ((i + .5) * paso - punta) % vuelta;
+            if (dd < 0) dd += vuelta;
+            return {
+              i: i,
+              d: Math.min(dd, vuelta - dd)
+            };
+          }).filter(function(o) {
+            return o.i !== elegido;
+          }).sort(function(x, y) {
+            return x.d - y.d;
+          }).slice(0, cant - 1).map(function(o) {
+            return o.i;
+          });
           gan.dataset.i = elegido;
           dibujar();
           gan.animate && !quieto && gan.animate([ {

@@ -176,3 +176,8 @@ button.ocupado::after{content:"";position:absolute;left:50%;top:50%;width:18px;h
 textarea.rr-soltar{border-color:var(--acento)!important;background:var(--hoja)!important;box-shadow:0 0 0 3px rgba(217,161,90,.25)}
 .rr-aviso-archivo{margin-top:8px}
 .desp[data-op="equipos"] .desp-lista.dos:not([hidden]){grid-template-columns:repeat(4,1fr)}
+.desp[data-op="equipos"] .desp-lista.dos:not([hidden]){gap:6px;padding:8px}
+.desp[data-op="equipos"] .desp-lista li{padding:8px 0;text-align:center;border:1px solid var(--linea2);border-radius:6px;background:var(--bg);font-variant-numeric:tabular-nums;transition:border-color .2s,color .2s,background .2s}
+.desp[data-op="equipos"] .desp-lista li::before,.desp[data-op="equipos"] .desp-lista li[aria-selected="true"]::before{display:none}
+.desp[data-op="equipos"] .desp-lista li:hover,.desp[data-op="equipos"] .desp-lista li:focus{border-color:var(--acento);background:var(--hueco)}
+.desp[data-op="equipos"] .desp-lista li[aria-selected="true"]{border-color:var(--acento);color:var(--acento);font-weight:600}

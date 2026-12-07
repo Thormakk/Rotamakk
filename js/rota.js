@@ -327,9 +327,12 @@
           res.hidden = false;
           return;
         }
-        if (items.length === 1 && todos.length > 1) {
+        var pide = op.cantidad | 0 || 1;
+        if (items.length && items.length <= pide && (items.length > 1 || todos.length > 1)) {
           gana = 0;
-          extra = [];
+          extra = items.map(function(_, i) {
+            return i;
+          }).slice(1);
           mostrarSalidos(items.slice());
           dibujar();
           return;

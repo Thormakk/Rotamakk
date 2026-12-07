@@ -175,3 +175,4 @@ button.ocupado::after{content:"";position:absolute;left:50%;top:50%;width:18px;h
 #r-orden-lista{margin:0;padding-left:22px}
 textarea.rr-soltar{border-color:var(--acento)!important;background:var(--hoja)!important;box-shadow:0 0 0 3px rgba(217,161,90,.25)}
 .rr-aviso-archivo{margin-top:8px}
+.desp[data-op="equipos"] .desp-lista.dos:not([hidden]){grid-template-columns:repeat(4,1fr)}

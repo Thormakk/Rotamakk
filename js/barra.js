@@ -205,7 +205,7 @@
     $$("a", lista).forEach(function(a) {
       a.addEventListener("click", function() {
         try {
-          localStorage.setItem("signomakk-idioma", a.getAttribute("hreflang"));
+          localStorage.setItem("rotamakk-idioma", a.getAttribute("hreflang"));
         } catch (e) {}
       });
     });

@@ -100,10 +100,14 @@ window.IM_DIC = {
   "Este navegador no organiza este sorteo.": "Deze loting is niet in deze browser gemaakt.",
   "Se borró, o pasaron los 60 días.": "Hij is verwijderd, of de 60 dagen zijn voorbij.",
   "Tu lugar se abrió desde otro teléfono": "Je plek is op een andere telefoon geopend",
+  "Seleccionar archivo": "Bestand selecteren",
+  "No se pudo abrir el archivo": "Kan bestand niet openen",
   "Tinta y ámbar": "Inkt en amber",
   "Colores sobrios": "Ingetogen kleuren",
   Pastel: "Pastel",
   Salieron: "Uitslagen",
+  "Quedan {0} de {1}": "Nog {0} van {1}",
   "Ya salieron todos.": "Iedereen is al gekozen.",
-  "Quedan {0} de {1}": "Nog {0} van {1}"
+  "La primera columna del archivo está vacía.": "De eerste kolom van het bestand is leeg.",
+  "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "Dat formaat kan niet worden gelezen. Sla het op als .xlsx of .csv en probeer het opnieuw."
 };

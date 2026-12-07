@@ -100,10 +100,14 @@ window.IM_DIC = {
   "Este navegador no organiza este sorteo.": "Este sorteio não foi criado neste navegador.",
   "Se borró, o pasaron los 60 días.": "Foi apagado, ou os 60 dias já passaram.",
   "Tu lugar se abrió desde otro teléfono": "Sua vaga foi aberta em outro celular",
+  "Seleccionar archivo": "Selecionar arquivo",
+  "No se pudo abrir el archivo": "Não foi possível abrir o ficheiro",
   "Tinta y ámbar": "Tinta e âmbar",
   "Colores sobrios": "Cores sóbrias",
   Pastel: "Pastel",
   Salieron: "Resultados",
+  "Quedan {0} de {1}": "Restam {0} de {1}",
   "Ya salieron todos.": "Todos já saíram.",
-  "Quedan {0} de {1}": "Restam {0} de {1}"
+  "La primera columna del archivo está vacía.": "A primeira coluna do arquivo está vazia.",
+  "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "Esse formato não pode ser lido. Salve como .xlsx ou .csv e tente novamente."
 };

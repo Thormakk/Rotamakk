@@ -100,10 +100,14 @@ window.IM_DIC = {
   "Este navegador no organiza este sorteo.": "Den här dragningen skapades inte i den här webbläsaren.",
   "Se borró, o pasaron los 60 días.": "Den har raderats, eller så har de 60 dagarna gått.",
   "Tu lugar se abrió desde otro teléfono": "Din plats har öppnats på en annan telefon",
+  "Seleccionar archivo": "Välj fil",
+  "No se pudo abrir el archivo": "Det går inte att öppna filen",
   "Tinta y ámbar": "Bläck och bärnsten",
   "Colores sobrios": "Dämpade färger",
   Pastel: "Pastell",
   Salieron: "Resultat",
+  "Quedan {0} de {1}": "{0} av {1} kvar",
   "Ya salieron todos.": "Alla har kommit ut.",
-  "Quedan {0} de {1}": "{0} av {1} kvar"
+  "La primera columna del archivo está vacía.": "Den första kolumnen i filen är tom.",
+  "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "Det formatet kan inte läsas. Spara det som .xlsx eller .csv och försök igen."
 };

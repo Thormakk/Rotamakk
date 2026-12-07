@@ -100,10 +100,14 @@ window.IM_DIC = {
   "Este navegador no organiza este sorteo.": "Bu çekiliş bu tarayıcıda oluşturulmadı.",
   "Se borró, o pasaron los 60 días.": "Silinmiş veya 60 gün geçmiş.",
   "Tu lugar se abrió desde otro teléfono": "Yeriniz başka bir telefonda açıldı",
+  "Seleccionar archivo": "Dosya seç",
+  "No se pudo abrir el archivo": "Dosya açılamadı",
   "Tinta y ámbar": "Mürekkep ve kehribar",
   "Colores sobrios": "Sade renkler",
   Pastel: "Pastel",
   Salieron: "Sonuçlar",
+  "Quedan {0} de {1}": "{1} kişiden {0} kişi kaldı",
   "Ya salieron todos.": "Herkes çıktı.",
-  "Quedan {0} de {1}": "{1} kişiden {0} kişi kaldı"
+  "La primera columna del archivo está vacía.": "Dosyanın ilk sütunu boş.",
+  "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "Bu format okunamaz. .xlsx veya .csv olarak kaydedin ve tekrar deneyin."
 };

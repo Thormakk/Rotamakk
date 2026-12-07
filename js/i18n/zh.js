@@ -100,10 +100,14 @@ window.IM_DIC = {
   "Este navegador no organiza este sorteo.": "此抽签不是在这个浏览器中创建的。",
   "Se borró, o pasaron los 60 días.": "它已被删除，或已超过 60 天。",
   "Tu lugar se abrió desde otro teléfono": "你的位置在另一部手机上被打开了",
+  "Seleccionar archivo": "选择文件",
+  "No se pudo abrir el archivo": "无法打开文件",
   "Tinta y ámbar": "墨色与琥珀",
   "Colores sobrios": "素雅配色",
   Pastel: "粉彩",
   Salieron: "结果",
+  "Quedan {0} de {1}": "还剩 {0} / {1}",
   "Ya salieron todos.": "所有人都已抽出。",
-  "Quedan {0} de {1}": "还剩 {0} / {1}"
+  "La primera columna del archivo está vacía.": "文件的第一列为空。",
+  "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "该格式无法读取。请将其保存为.xlsx或.csv，然后重试。"
 };

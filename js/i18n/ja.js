@@ -100,10 +100,14 @@ window.IM_DIC = {
   "Este navegador no organiza este sorteo.": "この抽選はこのブラウザで作成されたものではありません。",
   "Se borró, o pasaron los 60 días.": "削除されたか、60 日が経過しました。",
   "Tu lugar se abrió desde otro teléfono": "別のスマートフォンで参加枠が開かれました",
+  "Seleccionar archivo": "ファイルを選択",
+  "No se pudo abrir el archivo": "ファイルを開けません",
   "Tinta y ámbar": "インクとアンバー",
   "Colores sobrios": "落ち着いた色",
   Pastel: "パステル",
   Salieron: "結果",
+  "Quedan {0} de {1}": "残り {0} / {1}",
   "Ya salieron todos.": "全員が出ました。",
-  "Quedan {0} de {1}": "残り {0} / {1}"
+  "La primera columna del archivo está vacía.": "ファイルの最初の列が空です。",
+  "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "その形式は読み取れません。.xlsxまたは.csvとして保存して、もう一度お試しください。"
 };

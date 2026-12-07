@@ -1573,3 +1573,212 @@
   } catch (e) {}
   if (q.length === 6) entrar(q); else if (ultimo && (guardado(ultimo).admin || guardado(ultimo).llave)) entrar(ultimo); else preparar($("on-crear"));
 })();
+
+(function() {
+  "use strict";
+  var d = document;
+  function T(s) {
+    return window.TR ? window.TR(s) : s;
+  }
+  var lib = null;
+  function fflate() {
+    return lib || (lib = new Promise(function(ok, mal) {
+      var s = d.createElement("script");
+      s.src = "/vendor/fflate.min.js";
+      s.onload = function() {
+        ok(window.fflate);
+      };
+      s.onerror = function() {
+        lib = null;
+        mal();
+      };
+      d.head.appendChild(s);
+    }));
+  }
+  function xml(t) {
+    return (new DOMParser).parseFromString(t, "application/xml");
+  }
+  function hijos(n, nombre) {
+    return Array.prototype.filter.call(n.childNodes, function(c) {
+      return c.localName === nombre;
+    });
+  }
+  function texto(n) {
+    return (n.textContent || "").replace(/\s+/g, " ").trim();
+  }
+  function deXlsx(buf, F) {
+    var z = F.unzipSync(new Uint8Array(buf)), s = function(p) {
+      return z[p] ? F.strFromU8(z[p]) : "";
+    };
+    var comp = [];
+    var ss = s("xl/sharedStrings.xml");
+    if (ss) Array.prototype.forEach.call(xml(ss).getElementsByTagNameNS("*", "si"), function(si) {
+      comp.push(Array.prototype.map.call(si.getElementsByTagNameNS("*", "t"), function(t) {
+        return t.textContent;
+      }).join(""));
+    });
+    var hoja = "xl/worksheets/sheet1.xml", wb = s("xl/workbook.xml"), rels = s("xl/_rels/workbook.xml.rels");
+    if (wb && rels) {
+      var sh = xml(wb).getElementsByTagNameNS("*", "sheet")[0], id = sh && (sh.getAttribute("r:id") || sh.getAttributeNS("http://schemas.openxmlformats.org/officeDocument/2006/relationships", "id"));
+      Array.prototype.forEach.call(xml(rels).getElementsByTagNameNS("*", "Relationship"), function(r) {
+        if (r.getAttribute("Id") === id) {
+          var t = r.getAttribute("Target").replace(/^\/?(xl\/)?/, "");
+          hoja = "xl/" + t;
+        }
+      });
+    }
+    var out = [];
+    Array.prototype.forEach.call(xml(s(hoja)).getElementsByTagNameNS("*", "c"), function(c) {
+      var ref = c.getAttribute("r") || "";
+      if (!/^A\d+$/.test(ref)) return;
+      var t = c.getAttribute("t"), v = c.getElementsByTagNameNS("*", "v")[0], val = "";
+      if (t === "s") val = comp[+(v && v.textContent)] || ""; else if (t === "inlineStr") val = texto(c); else val = v ? v.textContent : "";
+      out.push(val);
+    });
+    return out;
+  }
+  function deOds(buf, F) {
+    var z = F.unzipSync(new Uint8Array(buf)), doc = xml(F.strFromU8(z["content.xml"])), tabla = doc.getElementsByTagNameNS("*", "table")[0], out = [];
+    if (!tabla) return out;
+    Array.prototype.forEach.call(tabla.getElementsByTagNameNS("*", "table-row"), function(f) {
+      var c = hijos(f, "table-cell")[0] || hijos(f, "covered-table-cell")[0], rep = +(f.getAttribute("table:number-rows-repeated") || 1);
+      var v = c ? Array.prototype.map.call(c.getElementsByTagNameNS("*", "p"), texto).join(" ") : "";
+      if (v) for (var i = 0; i < Math.min(rep, 1e3); i++) out.push(v);
+    });
+    return out;
+  }
+  function deCsv(t, csv) {
+    var lineas = t.replace(/^﻿/, "").split(/\r?\n/);
+    if (!csv) return lineas;
+    var m = lineas.slice(0, 20).join("\n"), sep = [ ";", "\t", "," ].sort(function(a, b) {
+      return m.split(b).length - m.split(a).length;
+    })[0];
+    return lineas.map(function(l) {
+      if (l[0] === '"') {
+        var r = l.match(/^"((?:[^"]|"")*)"/);
+        return r ? r[1].replace(/""/g, '"') : l;
+      }
+      return l.split(sep)[0];
+    });
+  }
+  function leer(file) {
+    var n = (file.name || "").toLowerCase();
+    if (/\.(xlsx|xlsm|ods)$/.test(n)) return Promise.all([ file.arrayBuffer(), fflate() ]).then(function(r) {
+      return /\.ods$/.test(n) ? deOds(r[0], r[1]) : deXlsx(r[0], r[1]);
+    });
+    if (/\.(csv|tsv|txt)$/.test(n) || /^text\//.test(file.type)) return file.text().then(function(t) {
+      return deCsv(t, !/\.txt$/.test(n));
+    });
+    return Promise.reject("formato");
+  }
+  function aviso(ta, msj) {
+    var campo = ta.closest(".campo") || ta, p = campo.parentNode.querySelector(".rr-aviso-archivo");
+    if (!msj) {
+      if (p) p.remove();
+      return;
+    }
+    if (!p) {
+      p = d.createElement("p");
+      p.className = "gen-aviso rr-aviso-archivo";
+      p.setAttribute("role", "alert");
+      campo.insertAdjacentElement("afterend", p);
+    }
+    p.textContent = msj;
+  }
+  function cargar(ta, file) {
+    aviso(ta, "");
+    leer(file).then(function(l) {
+      l = l.map(function(x) {
+        return String(x).replace(/\s+/g, " ").trim();
+      }).filter(Boolean).slice(0, 500);
+      if (!l.length) {
+        aviso(ta, T("La primera columna del archivo está vacía."));
+        return;
+      }
+      ta.value = l.join("\n");
+      ta.dispatchEvent(new Event("input", {
+        bubbles: true
+      }));
+      if (window.Signo && Signo.contar) Signo.contar({
+        accion: "procesar",
+        resultado: "ok",
+        n: l.length,
+        opciones: "Lista desde archivo: " + (file.name.split(".").pop() || "").toLowerCase()
+      });
+    }, function(e) {
+      aviso(ta, e === "formato" ? T("Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.") : T("No se pudo abrir el archivo"));
+    });
+  }
+  var ACEPTA = ".xlsx,.xlsm,.ods,.csv,.tsv,.txt";
+  function preparar(ta, lugarBoton) {
+    ta.addEventListener("dragover", function(e) {
+      if (e.dataTransfer && Array.prototype.indexOf.call(e.dataTransfer.types, "Files") >= 0) {
+        e.preventDefault();
+        ta.classList.add("rr-soltar");
+      }
+    });
+    ta.addEventListener("dragleave", function() {
+      ta.classList.remove("rr-soltar");
+    });
+    ta.addEventListener("drop", function(e) {
+      if (!e.dataTransfer || !e.dataTransfer.files.length) return;
+      e.preventDefault();
+      ta.classList.remove("rr-soltar");
+      cargar(ta, e.dataTransfer.files[0]);
+    });
+    if (!lugarBoton) return;
+    var b = d.createElement("button");
+    b.type = "button";
+    b.className = "rr-archivo";
+    b.textContent = T("Seleccionar archivo");
+    var inp = d.createElement("input");
+    inp.type = "file";
+    inp.accept = ACEPTA;
+    inp.hidden = true;
+    b.addEventListener("click", function() {
+      inp.value = "";
+      inp.click();
+    });
+    inp.addEventListener("change", function() {
+      if (inp.files[0]) cargar(ta, inp.files[0]);
+    });
+    lugarBoton(b);
+    b.insertAdjacentElement("afterend", inp);
+  }
+  var r = d.getElementById("r-opciones");
+  if (r && !r.hidden) {
+    var acc = r.closest(".rr-lista").querySelector(".rr-acciones");
+    preparar(r, function(b) {
+      acc.appendChild(b);
+    });
+  }
+  [ "e-nombres", "g-lista" ].forEach(function(id) {
+    var ta = d.getElementById(id);
+    if (!ta) return;
+    preparar(ta, function(b) {
+      var ay = ta.closest(".campo").nextElementSibling;
+      var fila = d.createElement("div");
+      fila.className = "rr-acciones";
+      fila.appendChild(b);
+      (ay || ta).insertAdjacentElement("afterend", fila);
+    });
+  });
+  d.addEventListener("dragover", function(e) {
+    var ta = e.target.closest && e.target.closest(".eq-cat-lista");
+    if (ta && e.dataTransfer && Array.prototype.indexOf.call(e.dataTransfer.types, "Files") >= 0) {
+      e.preventDefault();
+      ta.classList.add("rr-soltar");
+    }
+  });
+  d.addEventListener("dragleave", function(e) {
+    var ta = e.target.closest && e.target.closest(".eq-cat-lista");
+    if (ta) ta.classList.remove("rr-soltar");
+  });
+  d.addEventListener("drop", function(e) {
+    var ta = e.target.closest && e.target.closest(".eq-cat-lista");
+    if (!ta || !e.dataTransfer || !e.dataTransfer.files.length) return;
+    e.preventDefault();
+    ta.classList.remove("rr-soltar");
+    cargar(ta, e.dataTransfer.files[0]);
+  });
+})();

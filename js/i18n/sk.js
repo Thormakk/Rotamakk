@@ -100,10 +100,14 @@ window.IM_DIC = {
   "Este navegador no organiza este sorteo.": "Toto losovanie nebolo vytvorené v tomto prehliadači.",
   "Se borró, o pasaron los 60 días.": "Bolo vymazané, alebo uplynulo 60 dní.",
   "Tu lugar se abrió desde otro teléfono": "Vaše miesto bolo otvorené na inom telefóne",
+  "Seleccionar archivo": "Vybrať súbor",
+  "No se pudo abrir el archivo": "Súbor sa nedá otvoriť",
   "Tinta y ámbar": "Atrament a jantár",
   "Colores sobrios": "Tlmené farby",
   Pastel: "Pastelové",
   Salieron: "Výsledky",
+  "Quedan {0} de {1}": "Zostáva {0} z {1}",
   "Ya salieron todos.": "Už padli všetci.",
-  "Quedan {0} de {1}": "Zostáva {0} z {1}"
+  "La primera columna del archivo está vacía.": "Prvý stĺpec súboru je prázdny.",
+  "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "Tento formát sa nedá prečítať. Uložte ho ako .xlsx alebo .csv a skúste to znova."
 };

@@ -100,10 +100,14 @@ window.IM_DIC = {
   "Este navegador no organiza este sorteo.": "यह ड्रॉ इस ब्राउज़र में नहीं बनाया गया था।",
   "Se borró, o pasaron los 60 días.": "इसे मिटा दिया गया या 60 दिन बीत गए।",
   "Tu lugar se abrió desde otro teléfono": "आपकी जगह दूसरे फ़ोन पर खोली गई",
+  "Seleccionar archivo": "फ़ाइल चुनें",
+  "No se pudo abrir el archivo": "फ़ाइल नहीं खोली जा सकती",
   "Tinta y ámbar": "स्याही और अंबर",
   "Colores sobrios": "सादे रंग",
   Pastel: "पेस्टल",
   Salieron: "नतीजे",
+  "Quedan {0} de {1}": "{1} में से {0} बाकी",
   "Ya salieron todos.": "सब निकल चुके हैं।",
-  "Quedan {0} de {1}": "{1} में से {0} बाकी"
+  "La primera columna del archivo está vacía.": "फ़ाइल का पहला कॉलम खाली है।",
+  "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "वह फॉर्मेट पढ़ा नहीं जा सकता। इसे .xlsx या .csv के रूप में सेव करें और फिर से प्रयास करें।"
 };

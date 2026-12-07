@@ -100,10 +100,14 @@ window.IM_DIC = {
   "Este navegador no organiza este sorteo.": "Эта жеребьёвка была создана не в этом браузере.",
   "Se borró, o pasaron los 60 días.": "Её удалили, или прошли 60 дней.",
   "Tu lugar se abrió desde otro teléfono": "Ваше место открыли на другом телефоне",
+  "Seleccionar archivo": "Выбрать файл",
+  "No se pudo abrir el archivo": "Не удалось открыть файл",
   "Tinta y ámbar": "Чернила и янтарь",
   "Colores sobrios": "Сдержанные цвета",
   Pastel: "Пастель",
   Salieron: "Результаты",
+  "Quedan {0} de {1}": "Осталось {0} из {1}",
   "Ya salieron todos.": "Выпали уже все.",
-  "Quedan {0} de {1}": "Осталось {0} из {1}"
+  "La primera columna del archivo está vacía.": "Первый столбец файла пуст.",
+  "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "Этот формат нельзя прочитать. Сохраните как .xlsx или .csv и попробуйте снова."
 };

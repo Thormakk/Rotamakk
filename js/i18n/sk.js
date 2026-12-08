@@ -106,10 +106,10 @@ window.IM_DIC = {
   "Colores sobrios": "Tlmené farby",
   Pastel: "Pastelové",
   Salieron: "Výsledky",
-  "Quedó": "Zostáva",
-  Quedaron: "Zostávajú",
   "Quedan {0} de {1}": "Zostáva {0} z {1}",
   "Ya salieron todos.": "Už padli všetci.",
   "La primera columna del archivo está vacía.": "Prvý stĺpec súboru je prázdny.",
-  "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "Tento formát sa nedá prečítať. Uložte ho ako .xlsx alebo .csv a skúste to znova."
+  "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "Tento formát sa nedá prečítať. Uložte ho ako .xlsx alebo .csv a skúste to znova.",
+  "Quedó": "Zostáva",
+  Quedaron: "Zostávajú"
 };

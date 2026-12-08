@@ -106,10 +106,10 @@ window.IM_DIC = {
   "Colores sobrios": "Сдержанные цвета",
   Pastel: "Пастель",
   Salieron: "Результаты",
-  "Quedó": "Остался",
-  Quedaron: "Остались",
   "Quedan {0} de {1}": "Осталось {0} из {1}",
   "Ya salieron todos.": "Выпали уже все.",
   "La primera columna del archivo está vacía.": "Первый столбец файла пуст.",
-  "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "Этот формат нельзя прочитать. Сохраните как .xlsx или .csv и попробуйте снова."
+  "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "Этот формат нельзя прочитать. Сохраните как .xlsx или .csv и попробуйте снова.",
+  "Quedó": "Остался",
+  Quedaron: "Остались"
 };

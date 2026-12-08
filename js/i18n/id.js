@@ -106,10 +106,10 @@ window.IM_DIC = {
   "Colores sobrios": "Warna kalem",
   Pastel: "Pastel",
   Salieron: "Hasil",
-  "Quedó": "Tersisa",
-  Quedaron: "Tersisa",
   "Quedan {0} de {1}": "Tersisa {0} dari {1}",
   "Ya salieron todos.": "Semua sudah keluar.",
   "La primera columna del archivo está vacía.": "Kolom pertama file kosong.",
-  "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "Format itu tidak dapat dibaca. Simpan sebagai .xlsx atau .csv dan coba lagi."
+  "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "Format itu tidak dapat dibaca. Simpan sebagai .xlsx atau .csv dan coba lagi.",
+  "Quedó": "Tersisa",
+  Quedaron: "Tersisa"
 };

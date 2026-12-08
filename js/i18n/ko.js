@@ -106,10 +106,10 @@ window.IM_DIC = {
   "Colores sobrios": "차분한 색",
   Pastel: "파스텔",
   Salieron: "결과",
-  "Quedó": "남은 이름",
-  Quedaron: "남은 이름",
   "Quedan {0} de {1}": "{1}명 중 {0}명 남음",
   "Ya salieron todos.": "모두 뽑혔습니다.",
   "La primera columna del archivo está vacía.": "파일의 첫 번째 열은 비어 있습니다.",
-  "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "그 형식은 읽을 수 없습니다. .xlsx 또는 .csv으로 저장한 후 다시 시도하세요."
+  "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "그 형식은 읽을 수 없습니다. .xlsx 또는 .csv으로 저장한 후 다시 시도하세요.",
+  "Quedó": "남은 이름",
+  Quedaron: "남은 이름"
 };

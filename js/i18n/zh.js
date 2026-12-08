@@ -106,10 +106,10 @@ window.IM_DIC = {
   "Colores sobrios": "素雅配色",
   Pastel: "粉彩",
   Salieron: "结果",
-  "Quedó": "剩下",
-  Quedaron: "剩下",
   "Quedan {0} de {1}": "还剩 {0} / {1}",
   "Ya salieron todos.": "所有人都已抽出。",
   "La primera columna del archivo está vacía.": "文件的第一列为空。",
-  "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "该格式无法读取。请将其保存为.xlsx或.csv，然后重试。"
+  "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "该格式无法读取。请将其保存为.xlsx或.csv，然后重试。",
+  "Quedó": "剩下",
+  Quedaron: "剩下"
 };

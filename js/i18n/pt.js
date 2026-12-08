@@ -106,10 +106,10 @@ window.IM_DIC = {
   "Colores sobrios": "Cores sóbrias",
   Pastel: "Pastel",
   Salieron: "Resultados",
-  "Quedó": "Restou",
-  Quedaron: "Restaram",
   "Quedan {0} de {1}": "Restam {0} de {1}",
   "Ya salieron todos.": "Todos já saíram.",
   "La primera columna del archivo está vacía.": "A primeira coluna do arquivo está vazia.",
-  "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "Esse formato não pode ser lido. Salve como .xlsx ou .csv e tente novamente."
+  "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "Esse formato não pode ser lido. Salve como .xlsx ou .csv e tente novamente.",
+  "Quedó": "Restou",
+  Quedaron: "Restaram"
 };

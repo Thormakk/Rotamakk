@@ -106,10 +106,10 @@ window.IM_DIC = {
   "Colores sobrios": "Dämpade färger",
   Pastel: "Pastell",
   Salieron: "Resultat",
-  "Quedó": "Kvar",
-  Quedaron: "Kvar",
   "Quedan {0} de {1}": "{0} av {1} kvar",
   "Ya salieron todos.": "Alla har kommit ut.",
   "La primera columna del archivo está vacía.": "Den första kolumnen i filen är tom.",
-  "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "Det formatet kan inte läsas. Spara det som .xlsx eller .csv och försök igen."
+  "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "Det formatet kan inte läsas. Spara det som .xlsx eller .csv och försök igen.",
+  "Quedó": "Kvar",
+  Quedaron: "Kvar"
 };

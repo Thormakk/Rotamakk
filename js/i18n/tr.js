@@ -106,10 +106,10 @@ window.IM_DIC = {
   "Colores sobrios": "Sade renkler",
   Pastel: "Pastel",
   Salieron: "Sonuçlar",
-  "Quedó": "Kalan",
-  Quedaron: "Kalanlar",
   "Quedan {0} de {1}": "{1} kişiden {0} kişi kaldı",
   "Ya salieron todos.": "Herkes çıktı.",
   "La primera columna del archivo está vacía.": "Dosyanın ilk sütunu boş.",
-  "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "Bu format okunamaz. .xlsx veya .csv olarak kaydedin ve tekrar deneyin."
+  "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "Bu format okunamaz. .xlsx veya .csv olarak kaydedin ve tekrar deneyin.",
+  "Quedó": "Kalan",
+  Quedaron: "Kalanlar"
 };

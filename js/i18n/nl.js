@@ -106,10 +106,10 @@ window.IM_DIC = {
   "Colores sobrios": "Ingetogen kleuren",
   Pastel: "Pastel",
   Salieron: "Uitslagen",
-  "Quedó": "Over",
-  Quedaron: "Over",
   "Quedan {0} de {1}": "Nog {0} van {1}",
   "Ya salieron todos.": "Iedereen is al gekozen.",
   "La primera columna del archivo está vacía.": "De eerste kolom van het bestand is leeg.",
-  "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "Dat formaat kan niet worden gelezen. Sla het op als .xlsx of .csv en probeer het opnieuw."
+  "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "Dat formaat kan niet worden gelezen. Sla het op als .xlsx of .csv en probeer het opnieuw.",
+  "Quedó": "Over",
+  Quedaron: "Over"
 };

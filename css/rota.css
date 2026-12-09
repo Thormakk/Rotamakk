@@ -184,3 +184,6 @@ textarea.rr-soltar{border-color:var(--acento)!important;background:var(--hoja)!i
 .desp[data-op="equipos"] .desp-lista li[aria-selected="true"],.desp[data-op="equipos"] .desp-lista li[aria-selected="true"]:hover{background:var(--acento);border-color:var(--acento);color:var(--hoja);font-weight:700}
 .con-qr{display:inline-flex;align-items:center;gap:6px}
 .con-qr::before{content:"";width:15px;height:15px;flex:none;background:currentColor;-webkit-mask:url(/img/qr-ico.svg) center/contain no-repeat;mask:url(/img/qr-ico.svg) center/contain no-repeat}
+.rr-acciones{gap:10px;align-items:center}
+.on-mas{gap:10px;align-items:center}
+.rr-acciones .boton-borde,.on-mas .boton-borde{display:inline-flex;align-items:center;min-height:36px}

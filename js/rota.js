@@ -1744,7 +1744,7 @@
     if (!lugarBoton) return;
     var b = d.createElement("button");
     b.type = "button";
-    b.className = "rr-archivo";
+    b.className = "rr-archivo boton-borde";
     b.textContent = T("Seleccionar archivo");
     var inp = d.createElement("input");
     inp.type = "file";
@@ -1764,7 +1764,7 @@
   if (r && !r.hidden) {
     var acc = r.closest(".rr-lista").querySelector(".rr-acciones");
     preparar(r, function(b) {
-      acc.appendChild(b);
+      acc.insertBefore(b, acc.querySelector("#r-vaciar"));
     });
   }
   [ "e-nombres", "g-lista" ].forEach(function(id) {

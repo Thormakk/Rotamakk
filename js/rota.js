@@ -56,18 +56,20 @@
       d.head.appendChild(s);
     });
     return qrLib.then(function() {
-      var q = window.qrcode(0, "M");
+      var q = window.qrcode(0, "H");
       q.addData(unescape(encodeURIComponent(texto)));
       q.make();
+      var C = 6, M = 3, n = q.getModuleCount(), t = (n + 2 * M) * C, P = n * C * .22 * 1.24, g = .35 * C, cx = t / 2;
       caja.innerHTML = q.createSvgTag({
-        cellSize: 6,
-        margin: 3,
+        cellSize: C,
+        margin: M,
         scalable: true
       });
       var svg = caja.querySelector("svg");
       if (svg) {
         svg.setAttribute("role", "img");
         svg.setAttribute("aria-label", rotulo || T("Código QR"));
+        svg.insertAdjacentHTML("beforeend", '<circle cx="' + cx + '" cy="' + cx + '" r="' + (P / 2 - g / 2) + '" fill="#FFFFFF" stroke="#000000" stroke-width="' + g + '"/>' + '<clipPath id="' + caja.id + '-logo"><circle cx="' + cx + '" cy="' + cx + '" r="' + (P / 2 - g) + '"/></clipPath>' + '<image href="/img/thormakk-qr.png" x="' + (cx - (P / 2 - g)) + '" y="' + (cx - (P / 2 - g)) + '" width="' + (P - 2 * g) + '" height="' + (P - 2 * g) + '" preserveAspectRatio="xMidYMid meet" clip-path="url(#' + caja.id + '-logo)"/>');
       }
     });
   };
@@ -544,7 +546,7 @@
           ta.focus();
           return;
         }
-        var url = enlaceRuleta(), largo = url.length > 1400;
+        var url = enlaceRuleta(), largo = url.length > 1250;
         d.getElementById("r-qr").hidden = largo;
         d.getElementById("r-qr-largo").hidden = !largo;
         if (!largo) RotaQR(d.getElementById("r-qr"), url, T("Código QR de la ruleta"));
@@ -834,7 +836,7 @@
     var gCaja = d.getElementById("g-compartir-caja");
     d.getElementById("g-compartir").addEventListener("click", function() {
       if (!ultimo) return;
-      var url = enlaceRes(), largo = url.length > 1400;
+      var url = enlaceRes(), largo = url.length > 1250;
       d.getElementById("g-qr").hidden = largo;
       d.getElementById("g-qr-largo").hidden = !largo;
       if (!largo) RotaQR(d.getElementById("g-qr"), url, T("Código QR del resultado"));

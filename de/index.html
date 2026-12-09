@@ -32,9 +32,9 @@
 <link href="/img/icono.svg" rel="icon" type="image/svg+xml"/>
 <link as="font" crossorigin="" href="/fuentes/instrument-serif-latin-400-normal.woff2" rel="preload" type="font/woff2"/>
 <link as="font" crossorigin="" href="/fuentes/inter-latin-400-normal.woff2" rel="preload" type="font/woff2"/>
-<link href="/css/signomakk.css?v=32" rel="stylesheet"/>
-<link href="/css/generador.css?v=32" rel="stylesheet"/>
-<link href="/css/rota.css?v=32" rel="stylesheet"/>
+<link href="/css/signomakk.css?v=33" rel="stylesheet"/>
+<link href="/css/generador.css?v=33" rel="stylesheet"/>
+<link href="/css/rota.css?v=33" rel="stylesheet"/>
 <script>
 
 (function(){var d=document.documentElement;d.classList.add("js");setTimeout(function(){d.classList.add("armada")},4000);if(location.hostname==="rota.thormakk.dev")d.classList.add("produccion");try{if(localStorage.getItem("rotamakk-sin-anuncios")){d.classList.add("sin-anuncios");d.dataset.anuncio="ninguno"}}catch(e){}if(d.classList.contains("produccion")&&!d.classList.contains("sin-anuncios")&&!self.crossOriginIsolated){var a=document.createElement("script");a.async=true;a.crossOrigin="anonymous";a.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1961541553388127";document.head.appendChild(a)}var q=new URLSearchParams(location.search),t=q.get("tema");
@@ -96,7 +96,7 @@ Diego
 Elena
 Facundo
 Gabriela
-Hugo</textarea></div><p class="gen-ayuda">Eine Option pro Zeile. Sie können eine ganze Liste einfügen.</p><p class="rr-cuenta" id="r-cuenta"></p><div class="rr-acciones"><button id="r-mezclar" type="button">Mischen</button><button id="r-ordenar" type="button">Sortieren</button><button id="r-vaciar" type="button">Leeren</button><button id="r-compartir" type="button">Rad teilen</button></div></div></section><section aria-label="Rad teilen" class="rr-compartir" hidden="" id="r-compartir-caja"><div class="on-cabeza"><div><p class="leido-tipo">Rad teilen</p><p class="on-sub">Wer den Link öffnet oder den QR-Code scannt, sieht genau dieses Glücksrad, mit Ihren Optionen und Ihren Farben.</p><div class="leido-acciones"><button class="boton-borde" id="r-enviar" type="button">Link teilen</button><button class="boton-borde" id="r-copiar" type="button">Link kopieren</button><button class="on-link" id="r-cerrar-compartir" type="button">Schließen</button></div><p class="rr-signo">Möchten Sie einen eigenen QR-Code mit Ihren Farben und Ihrem Logo? Kostenlos erstellen auf <a data-no-traducir="" href="https://signo.thormakk.dev/de/qr-generator/">signo.thormakk.dev</a>.</p></div><div class="on-qr" id="r-qr"></div></div><p class="on-sub" hidden="" id="r-qr-largo">Die Liste ist zu lang für einen QR-Code: Teilen Sie den Link.</p></section>
+Hugo</textarea></div><p class="gen-ayuda">Eine Option pro Zeile. Sie können eine ganze Liste einfügen.</p><p class="rr-cuenta" id="r-cuenta"></p><div class="rr-acciones"><button id="r-mezclar" type="button">Mischen</button><button id="r-ordenar" type="button">Sortieren</button><button id="r-vaciar" type="button">Leeren</button><button class="con-qr" id="r-compartir" type="button">Rad teilen</button></div></div></section><section aria-label="Rad teilen" class="rr-compartir" hidden="" id="r-compartir-caja"><div class="on-cabeza"><div><p class="leido-tipo">Rad teilen</p><p class="on-sub">Wer den Link öffnet oder den QR-Code scannt, sieht genau dieses Glücksrad, mit Ihren Optionen und Ihren Farben.</p><div class="leido-acciones"><button class="boton-borde" id="r-enviar" type="button">Link teilen</button><button class="boton-borde" id="r-copiar" type="button">Link kopieren</button><button class="on-link" id="r-cerrar-compartir" type="button">Schließen</button></div><p class="rr-signo">Möchten Sie einen eigenen QR-Code mit Ihren Farben und Ihrem Logo? Kostenlos erstellen auf <a data-no-traducir="" href="https://signo.thormakk.dev/de/qr-generator/">signo.thormakk.dev</a>.</p></div><div class="on-qr" id="r-qr"></div></div><p class="on-sub" hidden="" id="r-qr-largo">Die Liste ist zu lang für einen QR-Code: Teilen Sie den Link.</p></section>
 <div aria-label="Optionen" class="h-opciones portada-opc"><div class="desp" data-op="duracion"><button aria-expanded="false" class="desp-boton" type="button"><span class="desp-texto"><span class="desp-rotulo">Drehdauer</span> <span class="desp-valor">Normal</span></span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></button><ul class="desp-lista" hidden="" role="listbox"><li aria-selected="false" data-v="3" role="option">Kurz</li><li aria-selected="true" data-v="5" role="option">Normal</li><li aria-selected="false" data-v="9" role="option">Lang</li></ul></div><div class="desp" data-op="sonido"><button aria-expanded="false" class="desp-boton" type="button"><span class="desp-texto"><span class="desp-rotulo">Ton</span> <span class="desp-valor">Mit Klicken</span></span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></button><ul class="desp-lista" hidden="" role="listbox"><li aria-selected="true" data-v="si" role="option">Mit Klicken</li><li aria-selected="false" data-v="no" role="option">Ohne Ton</li></ul></div><div class="desp" data-op="festejo"><button aria-expanded="false" class="desp-boton" type="button"><span class="desp-texto"><span class="desp-rotulo">Beim Ergebnis</span> <span class="desp-valor">Mit Konfetti</span></span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></button><ul class="desp-lista" hidden="" role="listbox"><li aria-selected="true" data-v="si" role="option">Mit Konfetti</li><li aria-selected="false" data-v="no" role="option">Ohne Konfetti</li></ul></div><div class="desp" data-op="misterio"><button aria-expanded="false" class="desp-boton" type="button"><span class="desp-texto"><span class="desp-rotulo">Mystery-Modus</span> <span class="desp-valor">Nein</span></span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></button><ul class="desp-lista" hidden="" role="listbox"><li aria-selected="true" data-v="no" role="option">Nein</li><li aria-selected="false" data-v="si" role="option">Versteckte Optionen</li></ul></div><div class="colores" data-color="paleta"><span class="colores-rot">Farben: <b>Kräftige Farben</b></span><div class="muestras"></div></div></div></div>
 </section>
 <aside aria-label="Werbung" class="anuncio anuncio-franja"><div><b class="t728" data-medida="728 × 90"></b><b class="t468" data-medida="468 × 60"></b><small>Anzeigenraum 1</small></div></aside>
@@ -114,12 +114,12 @@ Hugo</textarea></div><p class="gen-ayuda">Eine Option pro Zeile. Sie können ein
 <span class="otras">Ebenfalls von Thormakk: <a data-no-traducir="" href="https://folio.thormakk.dev/de/">Foliomakk</a> · <a data-no-traducir="" href="https://imago.thormakk.dev/de/">Imagomakk</a> · <a data-no-traducir="" href="https://signo.thormakk.dev/de/">Signomakk</a> · <a data-no-traducir="" href="https://verbo.thormakk.dev/de/">Verbomakk</a> · <a data-no-traducir="" href="https://audio.thormakk.dev/de/">Auremakk</a> · <a data-no-traducir="" href="https://keyarmor.thormakk.dev/de/">KeyArmor</a> · <a data-no-traducir="" href="https://keyarmordocs.thormakk.dev/de/">KeyArmor Docs</a></span>
 </div></div>
 </footer>
-<script src="/js/i18n/rutas.js?v=32"></script>
-<script src="/js/i18n/de.js?v=32"></script>
-<script src="/js/i18n.js?v=32"></script>
-<script src="/js/barra.js?v=32"></script>
-<script src="/js/comun.js?v=32"></script>
-<script src="/js/sitio.js?v=32"></script>
-<script src="/js/rota.js?v=32"></script>
+<script src="/js/i18n/rutas.js?v=33"></script>
+<script src="/js/i18n/de.js?v=33"></script>
+<script src="/js/i18n.js?v=33"></script>
+<script src="/js/barra.js?v=33"></script>
+<script src="/js/comun.js?v=33"></script>
+<script src="/js/sitio.js?v=33"></script>
+<script src="/js/rota.js?v=33"></script>
 </body>
 </html>

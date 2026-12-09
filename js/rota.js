@@ -59,7 +59,7 @@
       var q = window.qrcode(0, "H");
       q.addData(unescape(encodeURIComponent(texto)));
       q.make();
-      var C = 6, M = 3, n = q.getModuleCount(), t = (n + 2 * M) * C, P = n * C * .22 * 1.24, g = .35 * C, cx = t / 2;
+      var C = 6, M = 3, n = q.getModuleCount(), t = n * C + 2 * M, P = n * C * .22 * 1.24, g = .35 * C, cx = t / 2;
       caja.innerHTML = q.createSvgTag({
         cellSize: C,
         margin: M,

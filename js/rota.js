@@ -309,11 +309,26 @@
       } catch (e) {}
     }
     function mostrarSalidos(l, sinSorteo) {
-      if (tipo) tipo.textContent = sinSorteo ? l.length > 1 ? T("Quedaron") : T("Quedó") : l.length > 1 ? T("Salieron") : T("Salió");
+      if (tipo) tipo.textContent = l.length > 1 ? T("Salieron") : T("Salió");
       gan.textContent = l.join("\n");
       res.hidden = false;
       l.forEach(historial);
       if (NOMBRES && op.sale === "si") pendientes = l.slice();
+      ajustarOtra();
+    }
+    var bOtra = d.getElementById("r-otra"), otraTxt = bOtra ? bOtra.textContent : "", otraRepone = false;
+    function ajustarOtra() {
+      otraRepone = !!(NOMBRES && bReponer && todos.length && op.sale === "si" && !quedan().length);
+      if (bOtra) bOtra.textContent = otraRepone ? bReponer.textContent : otraTxt;
+    }
+    function reponer() {
+      ta.value = todos.join("\n");
+      pendientes = [];
+      res.hidden = true;
+      gana = null;
+      extra = [];
+      dibujar();
+      ajustarOtra();
     }
     function girar() {
       if (girando) return;
@@ -422,8 +437,9 @@
       })(t0);
     }
     bGirar.addEventListener("click", girar);
-    var bOtra = d.getElementById("r-otra");
-    if (bOtra) bOtra.addEventListener("click", girar);
+    if (bOtra) bOtra.addEventListener("click", function() {
+      if (otraRepone) reponer(); else girar();
+    });
     var bQuitar = d.getElementById("r-quitar");
     if (bQuitar) bQuitar.addEventListener("click", function() {
       var l = renglones(ta.value), i = l.indexOf(gan.textContent);
@@ -442,6 +458,7 @@
         pendientes = [];
       }
       dibujar();
+      guardarLista();
     });
     function bot(id, f) {
       var b = d.getElementById(id);
@@ -453,16 +470,10 @@
         gana = null;
         extra = [];
         dibujar();
+        guardarLista();
       });
     }
-    if (bReponer) bReponer.addEventListener("click", function() {
-      ta.value = todos.join("\n");
-      pendientes = [];
-      res.hidden = true;
-      gana = null;
-      extra = [];
-      dibujar();
-    });
+    if (bReponer) bReponer.addEventListener("click", reponer);
     var bOrden = d.getElementById("r-orden"), oCaja = d.getElementById("r-orden-caja"), oLista = d.getElementById("r-orden-lista");
     if (bOrden && oCaja) {
       bOrden.addEventListener("click", function() {
@@ -578,7 +589,45 @@
         cCaja.hidden = true;
       });
     }
+    if (ta.hidden) {
+      var SINO = {
+        en: [ "Yes", "No" ],
+        es: [ "Sí", "No" ],
+        de: [ "Ja", "Nein" ],
+        fr: [ "Oui", "Non" ],
+        it: [ "Sì", "No" ],
+        pt: [ "Sim", "Não" ],
+        nl: [ "Ja", "Nee" ],
+        sv: [ "Ja", "Nej" ],
+        pl: [ "Tak", "Nie" ],
+        cs: [ "Ano", "Ne" ],
+        sk: [ "Áno", "Nie" ],
+        ru: [ "Да", "Нет" ],
+        uk: [ "Так", "Ні" ],
+        tr: [ "Evet", "Hayır" ],
+        ja: [ "はい", "いいえ" ],
+        ko: [ "예", "아니요" ],
+        zh: [ "是", "否" ],
+        hi: [ "हाँ", "नहीं" ],
+        id: [ "Ya", "Tidak" ]
+      };
+      var sn = SINO[(d.documentElement.lang || "en").slice(0, 2)] || SINO.en;
+      ta.value = [ sn[0], sn[1], sn[0], sn[1], sn[0], sn[1] ].join("\n");
+    }
+    var CLAVE = ta.hidden ? "" : "rotamakk-lista-" + (NOMBRES ? "nombres" : "ruleta");
+    function guardarLista() {
+      if (!CLAVE) return;
+      try {
+        localStorage.setItem(CLAVE, NOMBRES ? todos.join("\n") : ta.value);
+      } catch (e) {}
+    }
     var hm = location.hash.match(/^#r=([A-Za-z0-9_-]+)$/);
+    if (!hm && CLAVE) {
+      try {
+        var guardada = localStorage.getItem(CLAVE);
+        if (guardada) ta.value = guardada;
+      } catch (e) {}
+    }
     if (hm) {
       try {
         var dato = JSON.parse(deB64(hm[1]));

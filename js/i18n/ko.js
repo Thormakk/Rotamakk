@@ -111,5 +111,6 @@ window.IM_DIC = {
   "La primera columna del archivo está vacía.": "파일의 첫 번째 열은 비어 있습니다.",
   "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "그 형식은 읽을 수 없습니다. .xlsx 또는 .csv으로 저장한 후 다시 시도하세요.",
   "Quedó": "남은 이름",
-  Quedaron: "남은 이름"
+  Quedaron: "남은 이름",
+  "Lamentamos que no te haya servido. ¿Qué pasó?": "도움이 되지 못해 죄송합니다. 무슨 일이 있었나요?"
 };

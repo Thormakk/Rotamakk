@@ -111,5 +111,6 @@ window.IM_DIC = {
   "La primera columna del archivo está vacía.": "Dosyanın ilk sütunu boş.",
   "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "Bu format okunamaz. .xlsx veya .csv olarak kaydedin ve tekrar deneyin.",
   "Quedó": "Kalan",
-  Quedaron: "Kalanlar"
+  Quedaron: "Kalanlar",
+  "Lamentamos que no te haya servido. ¿Qué pasó?": "Yardımcı olmadığı için üzgünüz. Ne oldu?"
 };

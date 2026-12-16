@@ -111,5 +111,6 @@ window.IM_DIC = {
   "La primera columna del archivo está vacía.": "Die erste Spalte der Datei ist leer.",
   "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "Dieses Format kann nicht gelesen werden. Speichern Sie es als .xlsx oder .csv und versuchen Sie es erneut.",
   "Quedó": "Übrig",
-  Quedaron: "Übrig"
+  Quedaron: "Übrig",
+  "Lamentamos que no te haya servido. ¿Qué pasó?": "Es tut uns leid, dass es nicht geholfen hat. Was ist passiert?"
 };

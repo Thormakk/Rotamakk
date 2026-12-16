@@ -111,5 +111,6 @@ window.IM_DIC = {
   "La primera columna del archivo está vacía.": "Prvý stĺpec súboru je prázdny.",
   "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "Tento formát sa nedá prečítať. Uložte ho ako .xlsx alebo .csv a skúste to znova.",
   "Quedó": "Zostáva",
-  Quedaron: "Zostávajú"
+  Quedaron: "Zostávajú",
+  "Lamentamos que no te haya servido. ¿Qué pasó?": "Je nám ľúto, že to nepomohlo. Čo sa stalo?"
 };

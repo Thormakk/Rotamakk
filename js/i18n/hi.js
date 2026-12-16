@@ -111,5 +111,6 @@ window.IM_DIC = {
   "La primera columna del archivo está vacía.": "फ़ाइल का पहला कॉलम खाली है।",
   "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "वह फॉर्मेट पढ़ा नहीं जा सकता। इसे .xlsx या .csv के रूप में सेव करें और फिर से प्रयास करें।",
   "Quedó": "बचा",
-  Quedaron: "बचे"
+  Quedaron: "बचे",
+  "Lamentamos que no te haya servido. ¿Qué pasó?": "हमें खेद है कि इससे मदद नहीं मिली। क्या हुआ?"
 };

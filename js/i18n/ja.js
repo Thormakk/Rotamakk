@@ -111,5 +111,6 @@ window.IM_DIC = {
   "La primera columna del archivo está vacía.": "ファイルの最初の列が空です。",
   "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "その形式は読み取れません。.xlsxまたは.csvとして保存して、もう一度お試しください。",
   "Quedó": "残り",
-  Quedaron: "残り"
+  Quedaron: "残り",
+  "Lamentamos que no te haya servido. ¿Qué pasó?": "役に立たず申し訳ありません。何があったのですか?"
 };

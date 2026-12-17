@@ -112,5 +112,6 @@ window.IM_DIC = {
   "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "该格式无法读取。请将其保存为.xlsx或.csv，然后重试。",
   "Quedó": "剩下",
   Quedaron: "剩下",
-  "Lamentamos que no te haya servido. ¿Qué pasó?": "很抱歉没帮上忙。发生了什么？"
+  "Lamentamos que no te haya servido. ¿Qué pasó?": "很抱歉没帮上忙。发生了什么？",
+  "El sorteo se guarda en nuestro servidor para que cada uno vea su resultado en su celular, y se borra a los 60 días.": "抽签结果会保存在我们的服务器上,以便每个人在手机上查看自己的结果,并在 60 天后删除。"
 };

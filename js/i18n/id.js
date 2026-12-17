@@ -112,5 +112,6 @@ window.IM_DIC = {
   "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "Format itu tidak dapat dibaca. Simpan sebagai .xlsx atau .csv dan coba lagi.",
   "Quedó": "Tersisa",
   Quedaron: "Tersisa",
-  "Lamentamos que no te haya servido. ¿Qué pasó?": "Kami minta maaf itu tidak membantu. Apa yang terjadi?"
+  "Lamentamos que no te haya servido. ¿Qué pasó?": "Kami minta maaf itu tidak membantu. Apa yang terjadi?",
+  "El sorteo se guarda en nuestro servidor para que cada uno vea su resultado en su celular, y se borra a los 60 días.": "Undian disimpan di server kami agar setiap orang dapat melihat hasilnya di ponselnya, dan dihapus setelah 60 hari."
 };

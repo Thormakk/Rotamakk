@@ -112,5 +112,6 @@ window.IM_DIC = {
   "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "Quel formato non può essere letto. Salvalo come .xlsx o .csv e riprova.",
   "Quedó": "Rimane",
   Quedaron: "Rimangono",
-  "Lamentamos que no te haya servido. ¿Qué pasó?": "Ci dispiace che non sia stato d'aiuto. Cosa è successo?"
+  "Lamentamos que no te haya servido. ¿Qué pasó?": "Ci dispiace che non sia stato d'aiuto. Cosa è successo?",
+  "El sorteo se guarda en nuestro servidor para que cada uno vea su resultado en su celular, y se borra a los 60 días.": "Il sorteggio viene salvato sul nostro server perché ognuno possa vedere il proprio risultato sul telefono, e viene eliminato dopo 60 giorni."
 };

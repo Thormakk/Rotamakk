@@ -112,5 +112,6 @@ window.IM_DIC = {
   "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "Tento formát sa nedá prečítať. Uložte ho ako .xlsx alebo .csv a skúste to znova.",
   "Quedó": "Zostáva",
   Quedaron: "Zostávajú",
-  "Lamentamos que no te haya servido. ¿Qué pasó?": "Je nám ľúto, že to nepomohlo. Čo sa stalo?"
+  "Lamentamos que no te haya servido. ¿Qué pasó?": "Je nám ľúto, že to nepomohlo. Čo sa stalo?",
+  "El sorteo se guarda en nuestro servidor para que cada uno vea su resultado en su celular, y se borra a los 60 días.": "Losovanie sa ukladá na náš server, aby každý videl svoj výsledok na telefóne, a po 60 dňoch sa vymaže."
 };

@@ -112,5 +112,6 @@ window.IM_DIC = {
   "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "वह फॉर्मेट पढ़ा नहीं जा सकता। इसे .xlsx या .csv के रूप में सेव करें और फिर से प्रयास करें।",
   "Quedó": "बचा",
   Quedaron: "बचे",
-  "Lamentamos que no te haya servido. ¿Qué pasó?": "हमें खेद है कि इससे मदद नहीं मिली। क्या हुआ?"
+  "Lamentamos que no te haya servido. ¿Qué pasó?": "हमें खेद है कि इससे मदद नहीं मिली। क्या हुआ?",
+  "El sorteo se guarda en nuestro servidor para que cada uno vea su resultado en su celular, y se borra a los 60 días.": "ड्रॉ हमारे सर्वर पर सहेजा जाता है ताकि हर कोई अपने फ़ोन पर अपना नतीजा देख सके, और 60 दिन बाद हटा दिया जाता है।"
 };

@@ -112,5 +112,6 @@ window.IM_DIC = {
   "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "그 형식은 읽을 수 없습니다. .xlsx 또는 .csv으로 저장한 후 다시 시도하세요.",
   "Quedó": "남은 이름",
   Quedaron: "남은 이름",
-  "Lamentamos que no te haya servido. ¿Qué pasó?": "도움이 되지 못해 죄송합니다. 무슨 일이 있었나요?"
+  "Lamentamos que no te haya servido. ¿Qué pasó?": "도움이 되지 못해 죄송합니다. 무슨 일이 있었나요?",
+  "El sorteo se guarda en nuestro servidor para que cada uno vea su resultado en su celular, y se borra a los 60 días.": "추첨 내용은 모두가 휴대전화에서 자신의 결과를 볼 수 있도록 당사 서버에 저장되며, 60일 후에 삭제됩니다."
 };

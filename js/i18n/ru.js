@@ -112,5 +112,6 @@ window.IM_DIC = {
   "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "Этот формат нельзя прочитать. Сохраните как .xlsx или .csv и попробуйте снова.",
   "Quedó": "Остался",
   Quedaron: "Остались",
-  "Lamentamos que no te haya servido. ¿Qué pasó?": "Жаль, что это не помогло. Что случилось?"
+  "Lamentamos que no te haya servido. ¿Qué pasó?": "Жаль, что это не помогло. Что случилось?",
+  "El sorteo se guarda en nuestro servidor para que cada uno vea su resultado en su celular, y se borra a los 60 días.": "Жеребьёвка хранится на нашем сервере, чтобы каждый мог увидеть свой результат на телефоне, и удаляется через 60 дней."
 };

@@ -112,5 +112,6 @@ window.IM_DIC = {
   "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "Det formatet kan inte läsas. Spara det som .xlsx eller .csv och försök igen.",
   "Quedó": "Kvar",
   Quedaron: "Kvar",
-  "Lamentamos que no te haya servido. ¿Qué pasó?": "Vi är ledsna att det inte hjälpte. Vad hände?"
+  "Lamentamos que no te haya servido. ¿Qué pasó?": "Vi är ledsna att det inte hjälpte. Vad hände?",
+  "El sorteo se guarda en nuestro servidor para que cada uno vea su resultado en su celular, y se borra a los 60 días.": "Dragningen sparas på vår server så att alla kan se sitt resultat i sin telefon, och raderas efter 60 dagar."
 };

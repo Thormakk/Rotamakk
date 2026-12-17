@@ -112,5 +112,6 @@ window.IM_DIC = {
   "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "Цей формат не можна прочитати. Збережіть його як .xlsx або .csv і спробуйте знову.",
   "Quedó": "Залишився",
   Quedaron: "Залишилися",
-  "Lamentamos que no te haya servido. ¿Qué pasó?": "Вибачте, що це не допомогло. Що сталося?"
+  "Lamentamos que no te haya servido. ¿Qué pasó?": "Вибачте, що це не допомогло. Що сталося?",
+  "El sorteo se guarda en nuestro servidor para que cada uno vea su resultado en su celular, y se borra a los 60 días.": "Жеребкування зберігається на нашому сервері, щоб кожен міг побачити свій результат на телефоні, і видаляється через 60 днів."
 };

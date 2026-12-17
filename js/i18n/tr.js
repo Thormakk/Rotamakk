@@ -112,5 +112,6 @@ window.IM_DIC = {
   "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "Bu format okunamaz. .xlsx veya .csv olarak kaydedin ve tekrar deneyin.",
   "Quedó": "Kalan",
   Quedaron: "Kalanlar",
-  "Lamentamos que no te haya servido. ¿Qué pasó?": "Yardımcı olmadığı için üzgünüz. Ne oldu?"
+  "Lamentamos que no te haya servido. ¿Qué pasó?": "Yardımcı olmadığı için üzgünüz. Ne oldu?",
+  "El sorteo se guarda en nuestro servidor para que cada uno vea su resultado en su celular, y se borra a los 60 días.": "Çekiliş, herkes sonucunu telefonunda görebilsin diye sunucumuzda saklanır ve 60 gün sonra silinir."
 };

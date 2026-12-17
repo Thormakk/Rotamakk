@@ -112,5 +112,6 @@ window.IM_DIC = {
   "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "その形式は読み取れません。.xlsxまたは.csvとして保存して、もう一度お試しください。",
   "Quedó": "残り",
   Quedaron: "残り",
-  "Lamentamos que no te haya servido. ¿Qué pasó?": "役に立たず申し訳ありません。何があったのですか?"
+  "Lamentamos que no te haya servido. ¿Qué pasó?": "役に立たず申し訳ありません。何があったのですか?",
+  "El sorteo se guarda en nuestro servidor para que cada uno vea su resultado en su celular, y se borra a los 60 días.": "抽選は、全員が自分の結果をスマートフォンで見られるよう当社のサーバーに保存され、60日後に削除されます。"
 };

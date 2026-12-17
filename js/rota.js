@@ -997,6 +997,15 @@
     inicio: "on-crear",
     anotar: "on-anotar"
   };
+  (function() {
+    var b = $("on-crear");
+    if (!b || $("on-nota-servidor")) return;
+    var n = d.createElement("p");
+    n.id = "on-nota-servidor";
+    n.className = "gen-ayuda";
+    n.textContent = T("El sorteo se guarda en nuestro servidor para que cada uno vea su resultado en su celular, y se borra a los 60 días.");
+    b.parentNode.insertBefore(n, b);
+  })();
   function cargarTs() {
     if (LOCAL || /^(localhost|127\.)/.test(location.hostname)) return Promise.resolve(null);
     cfg = cfg || fetch("/api/config").then(function(r) {

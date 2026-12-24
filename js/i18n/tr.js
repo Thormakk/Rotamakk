@@ -76,7 +76,7 @@ window.IM_DIC = {
   "El nombre o el PIN no coinciden.": "Ad veya PIN eşleşmiyor.",
   "Hubo demasiados intentos con ese nombre y ese lugar quedó bloqueado. Si seguís teniendo el teléfono con el que te anotaste, ahí todavía ves tu resultado.": "Bu adla çok fazla deneme yapıldı, bu yüzden yer kilitlendi. Katıldığınız telefon hâlâ sizdeyse sonucunuzu orada görmeye devam edersiniz.",
   "Hacen falta al menos 3 participantes.": "En az 3 katılımcı gerekir.",
-  "Hoy se crearon demasiados sorteos. Probá mañana.": "Bugün çok fazla beraberlik yaratıldı. Lütfen yarın deneyin.",
+  "Hoy se crearon demasiados sorteos. Probá mañana.": "Bugün çok fazla çekiliş oluşturuldu. Lütfen yarın deneyin.",
   "Este sorteo ya no existe": "Bu çekiliş artık mevcut değil",
   "Ese sorteo no existe": "O çekiş yok",
   "Revisá el código. Puede que se haya borrado o que hayan pasado los 60 días.": "Kodu kontrol edin. Çekiliş silinmiş veya 60 gün geçmiş olabilir.",

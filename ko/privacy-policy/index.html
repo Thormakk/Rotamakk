@@ -32,9 +32,9 @@
 <link href="/img/icono.svg" rel="icon" type="image/svg+xml"/>
 <link as="font" crossorigin="" href="/fuentes/instrument-serif-latin-400-normal.woff2" rel="preload" type="font/woff2"/>
 <link as="font" crossorigin="" href="/fuentes/inter-latin-400-normal.woff2" rel="preload" type="font/woff2"/>
-<link href="/css/signomakk.css?v=47" rel="stylesheet"/>
-<link href="/css/generador.css?v=47" rel="stylesheet"/>
-<link href="/css/rota.css?v=47" rel="stylesheet"/>
+<link href="/css/signomakk.css?v=48" rel="stylesheet"/>
+<link href="/css/generador.css?v=48" rel="stylesheet"/>
+<link href="/css/rota.css?v=48" rel="stylesheet"/>
 <script>
 
 (function(){var d=document.documentElement;d.classList.add("js");setTimeout(function(){d.classList.add("armada")},4000);if(location.hostname==="rota.thormakk.dev")d.classList.add("produccion");try{if(localStorage.getItem("rotamakk-sin-anuncios")){d.classList.add("sin-anuncios");d.dataset.anuncio="ninguno"}}catch(e){}if(d.classList.contains("produccion")&&!d.classList.contains("sin-anuncios")&&!self.crossOriginIsolated){var a=document.createElement("script");a.async=true;a.crossOrigin="anonymous";a.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1961541553388127";document.head.appendChild(a)}var q=new URLSearchParams(location.search),t=q.get("tema");
@@ -78,7 +78,7 @@ if(t==="tinta"||t==="papel")d.dataset.tema=t;})();
 <h2>3. 시크릿 산타</h2>
 <p>각 참가자가 가입하고 휴대폰에서 결과를 확인할 수 있도록, 추첨 결과는 Cloudflare에 호스팅된 Rotamakk 서버에 저장됩니다. 저희는 다음을 저장합니다:</p>
 <ul>
-<li>인출 코드, 예산, 날짜(입력 시);</li>
+<li>추첨 코드, 예산, 날짜(입력한 경우);</li>
 <li>각 참여자의 이름과 읽을 수 없도록 암호화해 저장하는 PIN;</li>
 <li>서로를 뽑을 수 없는 사람들, 그리고 추첨 결과;</li>
 <li>위시리스트와 참여자 간 익명 메시지.</li>
@@ -92,9 +92,9 @@ if(t==="tinta"||t==="papel")d.dataset.tema=t;})();
 </ul>
 <p>3절에 설명된 내용을 제외하고는 모두 기기에 남아 있습니다. 브라우저에서 사이트 데이터를 삭제하면 삭제할 수 있습니다.</p>
 <h2>5. 도구가 작동하도록 다운로드되는 것들</h2>
-<p>당신이 룰렛이나 결과를 공유하면, 브라우저는 QR 코드를 생성하는 컴포넌트를 다운로드합니다. 이 컴포넌트는 제3자 사이트가 아니라 Rotamakk 자체 사이트에서 가져온 것이며, 당신의 것도 포함하지 않습니다.</p>
+<p>룰렛이나 결과를 공유하면 브라우저가 QR 코드를 생성하는 컴포넌트를 다운로드합니다. 이 컴포넌트는 제3자 사이트가 아니라 Rotamakk 자체 사이트에서 가져오며, 사용자의 정보는 전혀 담겨 있지 않습니다.</p>
 <h2>6. 로봇 방지 확인</h2>
-<p>남용을 막기 위해, 시크릿 산타 추첨을 만들고 가입할 때 브라우저가 Cloudflare 체크(Turnstile)를 실행하는데, 대부분의 경우 아무것도 요구하지 않습니다.</p>
+<p>남용을 막기 위해, 시크릿 산타 추첨을 만들고 등록할 때 브라우저가 Cloudflare 확인(Turnstile)을 실행하며, 대부분의 경우 사용자에게 아무것도 요구하지 않습니다.</p>
 <h2>7. 광고</h2>
 <p>광고는 Google AdSense가 표시합니다. Google과 파트너는 광고를 표시하고 측정하며, 동의하면 맞춤화하기 위해 쿠키와 식별자를 사용합니다. 유럽 경제 지역, 영국 또는 스위스에 있다면 먼저 동의 안내로 허락을 구합니다. 선택은 언제든 바꿀 수 있습니다. 광고는 Google 자체 영역에 표시되며 Rotamakk는 입력한 내용을 Google에 넘기지 않습니다. Google의 데이터 사용 방식: <a href="https://policies.google.com/technologies/ads" rel="noopener" target="_blank">https://policies.google.com/technologies/ads</a></p>
 <p>Google은 이 사이트 및 다른 사이트에서의 방문을 기반으로 광고를 보여주기 위해 쿠키를 사용할 수 있습니다. Google Ads 설정: <a href="https://adssettings.google.com" rel="noopener" target="_blank">https://adssettings.google.com</a> 에서 개인화 광고를 비활성화할 수 있습니다.</p>
@@ -127,7 +127,7 @@ if(t==="tinta"||t==="papel")d.dataset.tema=t;})();
 <div class="envoltura columnas">
 <div><h4>Rotamakk</h4><a data-abrir-herr="" href="/ko/">도구</a><a href="/ko/faq/">자주 묻는 질문</a><a href="/ko/about-rotamakk/">소개</a><a href="/ko/write-to-us/">연락처: support@thormakk.dev</a></div>
 <div><h4>법적 고지</h4><a href="/ko/privacy-policy/">개인정보 처리방침</a><a href="/ko/terms-and-conditions/">이용약관</a><a href="/ko/open-source/">오픈 소스(AGPL)</a><a href="/ko/open-source/#licencia-comercial">상업용 라이선스</a></div>
-<div><h4>지원 Rotamakk</h4><span>Rotamakk 무료입니다. 도움이 되고 지원하고 싶다면 기부할 수 있습니다.</span><span class="donar"><a href="https://ko-fi.com/thormakk" rel="noopener" target="_blank">카드 결제(Ko-fi)</a><a data-cripto="bc1qtjrfa2qupee3xncfqla4jj95jtydecwfm0nrt8" href="#">Bitcoin</a><a data-cripto="TRBEfk1zZRbWmrBLzixUrYy8QRZN3ka9mc" href="#">USDT(TRON 네트워크)</a><a data-cripto="DsVTnv6ynYFkE3skEUktvUoupTbg95a6pffXjayfvcxP" href="#">Solana</a></span><span>암호화폐를 선택하면 주소가 복사되고, 지갑에서 이를 이체합니다. Rotamakk 결제를 처리하거나 결제 정보를 않습니다.</span></div>
+<div><h4>지원 Rotamakk</h4><span>Rotamakk 무료입니다. 도움이 되고 지원하고 싶다면 기부할 수 있습니다.</span><span class="donar"><a href="https://ko-fi.com/thormakk" rel="noopener" target="_blank">카드 결제(Ko-fi)</a><a data-cripto="bc1qtjrfa2qupee3xncfqla4jj95jtydecwfm0nrt8" href="#">Bitcoin</a><a data-cripto="TRBEfk1zZRbWmrBLzixUrYy8QRZN3ka9mc" href="#">USDT(TRON 네트워크)</a><a data-cripto="DsVTnv6ynYFkE3skEUktvUoupTbg95a6pffXjayfvcxP" href="#">Solana</a></span><span>암호화폐를 선택하면 주소가 복사되고, 송금은 직접 본인의 지갑에서 합니다. 는 결제를 처리하지 않으며 결제 정보도 보지 않습니다.</span></div>
 </div>
 <div class="banda"><div class="envoltura">
 <a aria-label="Thormakk, thormakk.dev" href="https://thormakk.dev" rel="noopener" target="_blank"><img alt="" height="40" src="/img/thormakk.png" width="40"/><span class="nombre-thormakk">Thormakk</span></a>
@@ -135,12 +135,12 @@ if(t==="tinta"||t==="papel")d.dataset.tema=t;})();
 <span class="otras">Thormakk의 다른 앱: <a data-no-traducir="" href="https://folio.thormakk.dev/ko/">Foliomakk</a> · <a data-no-traducir="" href="https://imago.thormakk.dev/ko/">Imagomakk</a> · <a data-no-traducir="" href="https://signo.thormakk.dev/ko/">Signomakk</a> · <a data-no-traducir="" href="https://verbo.thormakk.dev/ko/">Verbomakk</a> · <a data-no-traducir="" href="https://audio.thormakk.dev/ko/">Auremakk</a> · <a data-no-traducir="" href="https://calcu.thormakk.dev/ko/">Calcumakk</a> · <a data-no-traducir="" href="https://keyarmor.thormakk.dev/ko/">KeyArmor</a> · <a data-no-traducir="" href="https://keyarmordocs.thormakk.dev/ko/">KeyArmor Docs</a></span>
 </div></div>
 </footer>
-<script src="/js/i18n/rutas.js?v=47"></script>
-<script src="/js/i18n/ko.js?v=47"></script>
-<script src="/js/i18n.js?v=47"></script>
-<script src="/js/barra.js?v=47"></script>
-<script src="/js/comun.js?v=47"></script>
-<script src="/js/sitio.js?v=47"></script>
-<script src="/js/rota.js?v=47"></script>
+<script src="/js/i18n/rutas.js?v=48"></script>
+<script src="/js/i18n/ko.js?v=48"></script>
+<script src="/js/i18n.js?v=48"></script>
+<script src="/js/barra.js?v=48"></script>
+<script src="/js/comun.js?v=48"></script>
+<script src="/js/sitio.js?v=48"></script>
+<script src="/js/rota.js?v=48"></script>
 </body>
 </html>

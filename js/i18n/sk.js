@@ -79,7 +79,7 @@ window.IM_DIC = {
   "Hoy se crearon demasiados sorteos. Probá mañana.": "Dnes sa vytvorilo príliš veľa žrebovaní. Skúste to zajtra.",
   "Este sorteo ya no existe": "Tento ťah už neexistuje",
   "Ese sorteo no existe": "Tá remíza neexistuje",
-  "Revisá el código. Puede que se haya borrado o que hayan pasado los 60 días.": "Skontrolujte kód. Losovanie mohlo byť vymazané alebo uplynulo 60 dní.",
+  "Revisá el código. Puede que se haya borrado o que hayan pasado los 60 días.": "Skontrolujte kód. Žrebovanie mohlo byť vymazané alebo uplynulo 60 dní.",
   "Alguien recuperó tu lugar con tu nombre y tu PIN. Si fuiste vos, mirá tu resultado en ese teléfono. Si no, recuperalo vos con tu nombre y tu PIN.": "Niekto získal vaše miesto späť vaším menom a PIN-om. Ak ste to boli vy, pozrite si výsledok v tom telefóne. Ak nie, získajte ho späť sami svojím menom a PIN-om.",
   "Ese código no es válido": "Neplatný kód",
   "Tiene 6 letras y números, por ejemplo K7M-42P.": "Má 6 písmen a číslic, napríklad K7M-42P.",

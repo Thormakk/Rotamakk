@@ -80,7 +80,7 @@ window.IM_DIC = {
   "Este sorteo ya no existe": "Tento tah už neexistuje",
   "Ese sorteo no existe": "Tah neexistuje.",
   "Revisá el código. Puede que se haya borrado o que hayan pasado los 60 días.": "Zkontrolujte kód. Losování mohlo být smazáno nebo uplynulo 60 dní.",
-  "Alguien recuperó tu lugar con tu nombre y tu PIN. Si fuiste vos, mirá tu resultado en ese teléfono. Si no, recuperalo vos con tu nombre y tu PIN.": "Někdo získal vaše místo zpět vaším jménem a PINem. Pokud jste to byli vy, podívejte se na výsledek v tom telefonu. Pokud ne, získejte ho zpět sami svým jménem a PINem.",
+  "Alguien recuperó tu lugar con tu nombre y tu PIN. Si fuiste vos, mirá tu resultado en ese teléfono. Si no, recuperalo vos con tu nombre y tu PIN.": "Někdo získal vaše místo zpět pomocí vašeho jména a PINu. Pokud jste to byli vy, podívejte se na výsledek na tom telefonu. Pokud ne, získejte své místo zpět sami pomocí svého jména a PINu.",
   "Ese código no es válido": "Neplatný kód",
   "Tiene 6 letras y números, por ejemplo K7M-42P.": "Má 6 písmen a číslic, například K7M-42P.",
   "No se pudo crear el sorteo": "Nepodařilo se vytvořit draw",

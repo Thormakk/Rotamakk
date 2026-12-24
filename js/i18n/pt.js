@@ -90,7 +90,7 @@ window.IM_DIC = {
   "Armar de nuevo": "Montar de novo",
   "1 repetido": "1 repetido",
   "{0} repetidos": "{0} repetidos",
-  "Sortear de nuevo": "Execute o sorteio novamente",
+  "Sortear de nuevo": "Sortear de novo",
   "Anotate en el amigo invisible desde tu celular:": "Cadastre-se no Secret Santa pelo seu celular:",
   "Presupuesto: {0}": "Valor: {0}",
   "Todavía no escribió su lista de deseos.": "Essa pessoa ainda não escreveu a lista de desejos.",

@@ -107,7 +107,7 @@ window.IM_DIC = {
   Pastel: "Pastelové",
   Salieron: "Výsledky",
   "Quedan {0} de {1}": "Zostáva {0} z {1}",
-  "Ya salieron todos.": "Už padli všetci.",
+  "Ya salieron todos.": "Už boli vyžrebované všetky mená.",
   "La primera columna del archivo está vacía.": "Prvý stĺpec súboru je prázdny.",
   "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "Tento formát sa nedá prečítať. Uložte ho ako .xlsx alebo .csv a skúste to znova.",
   "Quedó": "Zostáva",

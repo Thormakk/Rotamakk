@@ -107,7 +107,7 @@ window.IM_DIC = {
   Pastel: "パステル",
   Salieron: "結果",
   "Quedan {0} de {1}": "残り {0} / {1}",
-  "Ya salieron todos.": "全員が出ました。",
+  "Ya salieron todos.": "全員が選ばれました。",
   "La primera columna del archivo está vacía.": "ファイルの最初の列が空です。",
   "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "その形式は読み取れません。.xlsxまたは.csvとして保存して、もう一度お試しください。",
   "Quedó": "残り",

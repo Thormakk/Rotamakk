@@ -107,7 +107,7 @@ window.IM_DIC = {
   Pastel: "Pastello",
   Salieron: "Risultati",
   "Quedan {0} de {1}": "Ne restano {0} su {1}",
-  "Ya salieron todos.": "Sono usciti tutti.",
+  "Ya salieron todos.": "Sono stati estratti tutti.",
   "La primera columna del archivo está vacía.": "La prima colonna del file è vuota.",
   "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "Quel formato non può essere letto. Salvalo come .xlsx o .csv e riprova.",
   "Quedó": "Rimane",

@@ -107,7 +107,7 @@ window.IM_DIC = {
   Pastel: "Pastelowe",
   Salieron: "Wyniki",
   "Quedan {0} de {1}": "Zostało {0} z {1}",
-  "Ya salieron todos.": "Wszyscy już wypadli.",
+  "Ya salieron todos.": "Wszystkie imiona zostały wylosowane.",
   "La primera columna del archivo está vacía.": "Pierwsza kolumna pliku jest pusta.",
   "Ese formato no se puede leer. Guardalo como .xlsx o .csv y probá de nuevo.": "Ten format nie może być odczytany. Zapisz go jako .xlsx lub .csv i spróbuj ponownie.",
   "Quedó": "Pozostało",

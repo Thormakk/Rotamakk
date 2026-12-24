@@ -90,7 +90,7 @@ window.IM_DIC = {
   "Armar de nuevo": "Yeniden oluştur",
   "1 repetido": "1 tekrar",
   "{0} repetidos": "{0} tekrar",
-  "Sortear de nuevo": "Çekilişi yeniden yapın",
+  "Sortear de nuevo": "Yeniden çekiliş yap",
   "Anotate en el amigo invisible desde tu celular:": "Telefonunuzdan Gizli Noel Baba'ya kaydolun:",
   "Presupuesto: {0}": "Bütçe: {0}",
   "Todavía no escribió su lista de deseos.": "Bu kişi henüz dilek listesini yazmadı.",

@@ -108,7 +108,7 @@ window.IM_RUTAS = {
     "preguntas-frecuentes": "domande-frequenti",
     "ruleta-de-nombres": "ruota-dei-nomi",
     "ruleta-si-o-no": "ruota-si-o-no",
-    "sorteo-de-ganadores": "estrazione-casuale-di-vincitori",
+    "sorteo-de-ganadores": "sorteggio-dei-vincitori",
     "terminos-y-condiciones": "termini-e-condizioni"
   },
   ja: {
@@ -233,7 +233,7 @@ window.IM_RUTAS = {
     "politica-de-privacidad": "gizlilik-politikasi",
     "preguntas-frecuentes": "sik-sorulan-sorular",
     "ruleta-de-nombres": "isim-carki",
-    "ruleta-si-o-no": "evet-ya-da-hayir-tekerlegi",
+    "ruleta-si-o-no": "evet-hayir-carki",
     "sorteo-de-ganadores": "kazanan-cekilisi",
     "terminos-y-condiciones": "sartlar-ve-kosullar"
   },

@@ -52,7 +52,7 @@ window.IM_DIC = {
   "Código QR del resultado": "Result QR code",
   "Código QR del sorteo": "Draw QR code",
   "Quitar a {0}": "Remove {0}",
-  "Sorteo hecho: {0} participantes": "Draw made: {0} participants",
+  "Sorteo hecho: {0} participantes": "Draw done: {0} participants",
   "Ver mi resultado": "See my result",
   "Elegí a alguien": "Choose someone",
   Guardado: "Saved",

@@ -67,7 +67,7 @@ window.IM_DIC = {
   "No hay conexión. Probá de nuevo.": "Bağlantı yok. Lütfen tekrar deneyin.",
   "Algo falló. Probá de nuevo en un rato.": "Bir şeyler ters gitti. Lütfen biraz sonra tekrar deneyin.",
   "No se pudo comprobar que no sos un robot. Probá de nuevo.": "Robot olmadığınız doğrulanamadı. Lütfen tekrar deneyin.",
-  "Ese sorteo no existe o ya se borró.": "O çizim yok ya da silinmiş.",
+  "Ese sorteo no existe o ya se borró.": "O çekiliş yok ya da silinmiş.",
   "La inscripción ya está cerrada.": "Katılım kapandı.",
   "Ya hay alguien anotado con ese nombre. Agregale el apellido o una inicial.": "Bu adla katılmış biri zaten var. Soyadınızı veya bir baş harf ekleyin.",
   "El sorteo ya tiene 50 participantes, el máximo.": "Kura çekilişinde zaten maksimum 50 katılımcı var.",

@@ -67,7 +67,7 @@ window.IM_DIC = {
   "No hay conexión. Probá de nuevo.": "Немає підключення. Спробуйте ще раз.",
   "Algo falló. Probá de nuevo en un rato.": "Щось пішло не так. Спробуйте пізніше.",
   "No se pudo comprobar que no sos un robot. Probá de nuevo.": "Не вдалося підтвердити, що ви не робот. Спробуйте ще раз.",
-  "Ese sorteo no existe o ya se borró.": "Цей малюнок не існує або був видалений.",
+  "Ese sorteo no existe o ya se borró.": "Такого розіграшу не існує або його було видалено.",
   "La inscripción ya está cerrada.": "Запис закрито.",
   "Ya hay alguien anotado con ese nombre. Agregale el apellido o una inicial.": "Людина з таким ім'ям уже записана. Додайте прізвище або ініціал.",
   "El sorteo ya tiene 50 participantes, el máximo.": "У розіграші вже 50 учасників, це максимум.",

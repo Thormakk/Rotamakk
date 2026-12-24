@@ -67,7 +67,7 @@ window.IM_DIC = {
   "No hay conexión. Probá de nuevo.": "没有网络连接。请重试。",
   "Algo falló. Probá de nuevo en un rato.": "出了点问题。请稍后再试。",
   "No se pudo comprobar que no sos un robot. Probá de nuevo.": "无法确认你不是机器人。请重试。",
-  "Ese sorteo no existe o ya se borró.": "那个抽奖不存在或已被删除。",
+  "Ese sorteo no existe o ya se borró.": "那个抽签不存在或已被删除。",
   "La inscripción ya está cerrada.": "参与已截止。",
   "Ya hay alguien anotado con ese nombre. Agregale el apellido o una inicial.": "已有人用这个名字参与了。请加上你的姓氏或首字母。",
   "El sorteo ya tiene 50 participantes, el máximo.": "抽签已经有50名参与者，这是最多人数。",

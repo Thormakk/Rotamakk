@@ -96,7 +96,7 @@ window.IM_DIC = {
   "Todavía no escribió su lista de deseos.": "Personen har inte skrivit sin önskelista än.",
   "Todavía no le escribiste.": "Du har inte skrivit till personen än.",
   "Todavía no te escribió.": "Personen har inte skrivit till dig än.",
-  "Con esas exclusiones no hay forma de sortear. Sacá alguna y probá de nuevo.": "Med de undantagen finns det inget sätt att göra oavgjort. Ta bort en och försök igen.",
+  "Con esas exclusiones no hay forma de sortear. Sacá alguna y probá de nuevo.": "Med de undantagen går det inte att göra någon lottning. Ta bort ett och försök igen.",
   "Este navegador no organiza este sorteo.": "Den här lottningen skapades inte i den här webbläsaren.",
   "Se borró, o pasaron los 60 días.": "Den har raderats, eller så har de 60 dagarna gått.",
   "Tu lugar se abrió desde otro teléfono": "Din plats har öppnats på en annan telefon",

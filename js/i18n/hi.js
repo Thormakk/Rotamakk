@@ -96,7 +96,7 @@ window.IM_DIC = {
   "Todavía no escribió su lista de deseos.": "इस व्यक्ति ने अभी तक अपनी इच्छा-सूची नहीं लिखी।",
   "Todavía no le escribiste.": "आपने अभी तक इस व्यक्ति को नहीं लिखा।",
   "Todavía no te escribió.": "इस व्यक्ति ने अभी तक आपको नहीं लिखा।",
-  "Con esas exclusiones no hay forma de sortear. Sacá alguna y probá de nuevo.": "इन बहिष्करणों के साथ ड्रॉ करने का कोई तरीका नहीं है। एक को हटाओ और फिर से कोशिश करो।",
+  "Con esas exclusiones no hay forma de sortear. Sacá alguna y probá de nuevo.": "इन बहिष्करणों के साथ ड्रॉ संभव नहीं है। एक को हटाइए और फिर कोशिश कीजिए।",
   "Este navegador no organiza este sorteo.": "यह ड्रॉ इस ब्राउज़र में नहीं बनाया गया था।",
   "Se borró, o pasaron los 60 días.": "इसे मिटा दिया गया या 60 दिन बीत गए।",
   "Tu lugar se abrió desde otro teléfono": "आपकी जगह दूसरे फ़ोन पर खोली गई",

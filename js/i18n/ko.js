@@ -96,7 +96,7 @@ window.IM_DIC = {
   "Todavía no escribió su lista de deseos.": "이 사람은 아직 위시리스트를 쓰지 않았습니다.",
   "Todavía no le escribiste.": "아직 이 사람에게 메시지를 보내지 않았습니다.",
   "Todavía no te escribió.": "이 사람은 아직 메시지를 보내지 않았습니다.",
-  "Con esas exclusiones no hay forma de sortear. Sacá alguna y probá de nuevo.": "그 제외 항목들 때문에 추첨을 만들 방법이 없습니다. 하나를 제거하고 다시 시도하세요.",
+  "Con esas exclusiones no hay forma de sortear. Sacá alguna y probá de nuevo.": "그 제외 항목들 때문에 추첨을 할 수 없습니다. 하나를 제거하고 다시 시도하세요.",
   "Este navegador no organiza este sorteo.": "이 추첨은 이 브라우저에서 생성된 것이 아닙니다.",
   "Se borró, o pasaron los 60 días.": "삭제되었거나 60일이 지났습니다.",
   "Tu lugar se abrió desde otro teléfono": "다른 휴대폰에서 자리가 열렸습니다",

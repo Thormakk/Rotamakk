@@ -96,7 +96,7 @@ window.IM_DIC = {
   "Todavía no escribió su lista de deseos.": "Bu kişi henüz dilek listesini yazmadı.",
   "Todavía no le escribiste.": "Bu kişiye henüz yazmadınız.",
   "Todavía no te escribió.": "Bu kişi size henüz yazmadı.",
-  "Con esas exclusiones no hay forma de sortear. Sacá alguna y probá de nuevo.": "Bu hariç tutmalarla çekilişi yapmanın bir yolu yok. Birini kaldır ve tekrar dene.",
+  "Con esas exclusiones no hay forma de sortear. Sacá alguna y probá de nuevo.": "Bu hariç tutmalarla çekiliş yapılamaz. Birini kaldırın ve tekrar deneyin.",
   "Este navegador no organiza este sorteo.": "Bu çekiliş bu tarayıcıda oluşturulmadı.",
   "Se borró, o pasaron los 60 días.": "Silinmiş veya 60 gün geçmiş.",
   "Tu lugar se abrió desde otro teléfono": "Yeriniz başka bir telefonda açıldı",

@@ -96,7 +96,7 @@ window.IM_DIC = {
   "Todavía no escribió su lista de deseos.": "Cette personne n’a pas encore écrit sa liste de souhaits.",
   "Todavía no le escribiste.": "Vous ne lui avez pas encore écrit.",
   "Todavía no te escribió.": "Cette personne ne vous a pas encore écrit.",
-  "Con esas exclusiones no hay forma de sortear. Sacá alguna y probá de nuevo.": "Avec ces exclusions, il n’y a aucun moyen de faire le tirage. Enlève-en un et réessaie.",
+  "Con esas exclusiones no hay forma de sortear. Sacá alguna y probá de nuevo.": "Avec ces exclusions, aucun tirage n’est possible. Retirez-en une et réessayez.",
   "Este navegador no organiza este sorteo.": "Ce tirage n’a pas été créé dans ce navigateur.",
   "Se borró, o pasaron los 60 días.": "Il a été supprimé, ou les 60 jours sont passés.",
   "Tu lugar se abrió desde otro teléfono": "Votre place a été ouverte sur un autre téléphone",

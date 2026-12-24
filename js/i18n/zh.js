@@ -96,7 +96,7 @@ window.IM_DIC = {
   "Todavía no escribió su lista de deseos.": "此人还没有写心愿单。",
   "Todavía no le escribiste.": "你还没有给此人写信。",
   "Todavía no te escribió.": "此人还没有给你写信。",
-  "Con esas exclusiones no hay forma de sortear. Sacá alguna y probá de nuevo.": "有了这些排除，就无法完成抽签。删除一个后再试一次。",
+  "Con esas exclusiones no hay forma de sortear. Sacá alguna y probá de nuevo.": "有了这些排除，就无法进行抽签。删除一个后再试一次。",
   "Este navegador no organiza este sorteo.": "这个抽奖并不是在这个浏览器里创建的。",
   "Se borró, o pasaron los 60 días.": "它已被删除，或已超过 60 天。",
   "Tu lugar se abrió desde otro teléfono": "你的位置在另一部手机上被打开了",

@@ -96,7 +96,7 @@ window.IM_DIC = {
   "Todavía no escribió su lista de deseos.": "Ten človek ešte nenapísal zoznam želaní.",
   "Todavía no le escribiste.": "Tomu človeku ste ešte nenapísali.",
   "Todavía no te escribió.": "Ten človek vám ešte nenapísal.",
-  "Con esas exclusiones no hay forma de sortear. Sacá alguna y probá de nuevo.": "S týmito vylúčeniami nie je možné žrebovanie uskutočniť. Odstráňte jeden a skúste to znova.",
+  "Con esas exclusiones no hay forma de sortear. Sacá alguna y probá de nuevo.": "S týmito vylúčeniami nie je možné žrebovanie uskutočniť. Odstráňte jedno a skúste to znova.",
   "Este navegador no organiza este sorteo.": "Tento draw nebol vytvorený v tomto prehliadači.",
   "Se borró, o pasaron los 60 días.": "Bolo vymazané, alebo uplynulo 60 dní.",
   "Tu lugar se abrió desde otro teléfono": "Vaše miesto bolo otvorené na inom telefóne",

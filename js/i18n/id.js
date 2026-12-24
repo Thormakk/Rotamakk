@@ -96,7 +96,7 @@ window.IM_DIC = {
   "Todavía no escribió su lista de deseos.": "Orang ini belum menulis daftar keinginannya.",
   "Todavía no le escribiste.": "Anda belum menulis kepada orang ini.",
   "Todavía no te escribió.": "Orang ini belum menulis kepada Anda.",
-  "Con esas exclusiones no hay forma de sortear. Sacá alguna y probá de nuevo.": "Dengan pengecualian tersebut, tidak ada cara untuk membuat undian. Hapus satu dan coba lagi.",
+  "Con esas exclusiones no hay forma de sortear. Sacá alguna y probá de nuevo.": "Dengan pengecualian tersebut, undian tidak dapat dilakukan. Hapus satu dan coba lagi.",
   "Este navegador no organiza este sorteo.": "Draw ini tidak dibuat di browser ini.",
   "Se borró, o pasaron los 60 días.": "Sudah dihapus atau sudah lewat 60 hari.",
   "Tu lugar se abrió desde otro teléfono": "Tempat Anda dibuka di ponsel lain",

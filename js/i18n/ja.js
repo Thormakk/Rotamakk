@@ -96,7 +96,7 @@ window.IM_DIC = {
   "Todavía no escribió su lista de deseos.": "この人はまだほしいものリストを書いていません。",
   "Todavía no le escribiste.": "まだこの人にメッセージを送っていません。",
   "Todavía no te escribió.": "この人からはまだメッセージがありません。",
-  "Con esas exclusiones no hay forma de sortear. Sacá alguna y probá de nuevo.": "その除外があると、抽選を行う方法がありません。1つ削除してもう一度試してください。",
+  "Con esas exclusiones no hay forma de sortear. Sacá alguna y probá de nuevo.": "その除外があると、抽選を行うことはできません。1つ削除してもう一度試してください。",
   "Este navegador no organiza este sorteo.": "このドローはこのブラウザで作成されたものではありません。",
   "Se borró, o pasaron los 60 días.": "削除されたか、60 日が経過しました。",
   "Tu lugar se abrió desde otro teléfono": "別のスマートフォンで参加枠が開かれました",

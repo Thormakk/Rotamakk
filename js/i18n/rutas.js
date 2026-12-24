@@ -2,7 +2,7 @@ window.IM_RUTAS = {
   cs: {
     "": "",
     "acerca-de": "o-rotamakk",
-    "amigo-invisible": "tajny-santa",
+    "amigo-invisible": "secret-santa",
     "codigo-abierto": "otevreny-zdrojovy-kod",
     "equipos-al-azar": "nahodne-tymy-nebo-skupiny",
     escribinos: "napiste-nam",
@@ -10,7 +10,7 @@ window.IM_RUTAS = {
     "preguntas-frecuentes": "caste-dotazy",
     "ruleta-de-nombres": "kolo-jmen",
     "ruleta-si-o-no": "kolo-ano-nebo-ne",
-    "sorteo-de-ganadores": "nahodny-vyber-viteze",
+    "sorteo-de-ganadores": "losovani-vitezu",
     "terminos-y-condiciones": "obchodni-podminky"
   },
   de: {
@@ -66,7 +66,7 @@ window.IM_RUTAS = {
     "preguntas-frecuentes": "questions-frequentes",
     "ruleta-de-nombres": "roue-des-noms",
     "ruleta-si-o-no": "roue-oui-ou-non",
-    "sorteo-de-ganadores": "selectionneur-aleatoire-de-gagnants",
+    "sorteo-de-ganadores": "tirage-au-sort-de-gagnants",
     "terminos-y-condiciones": "conditions-generales"
   },
   hi: {
@@ -94,7 +94,7 @@ window.IM_RUTAS = {
     "preguntas-frecuentes": "tanya-jawab",
     "ruleta-de-nombres": "roda-nama",
     "ruleta-si-o-no": "roda-ya-atau-tidak",
-    "sorteo-de-ganadores": "pemilih-pemenang-acak",
+    "sorteo-de-ganadores": "undi-pemenang",
     "terminos-y-condiciones": "syarat-dan-ketentuan"
   },
   it: {
@@ -108,7 +108,7 @@ window.IM_RUTAS = {
     "preguntas-frecuentes": "domande-frequenti",
     "ruleta-de-nombres": "ruota-dei-nomi",
     "ruleta-si-o-no": "ruota-si-o-no",
-    "sorteo-de-ganadores": "selezionatore-casuale-per-vincitori",
+    "sorteo-de-ganadores": "estrazione-casuale-di-vincitori",
     "terminos-y-condiciones": "termini-e-condizioni"
   },
   ja: {
@@ -148,15 +148,15 @@ window.IM_RUTAS = {
     escribinos: "schrijf-ons",
     "politica-de-privacidad": "privacybeleid",
     "preguntas-frecuentes": "veelgestelde-vragen",
-    "ruleta-de-nombres": "wiel-der-namen",
+    "ruleta-de-nombres": "namenwiel",
     "ruleta-si-o-no": "ja-of-nee-wiel",
-    "sorteo-de-ganadores": "willekeurige-winnaar-die-kiest",
+    "sorteo-de-ganadores": "winnaars-trekken",
     "terminos-y-condiciones": "algemene-voorwaarden"
   },
   pl: {
     "": "",
     "acerca-de": "o-rotamakk",
-    "amigo-invisible": "tajemniczy-mikolaj",
+    "amigo-invisible": "secret-santa",
     "codigo-abierto": "otwarte-oprogramowanie",
     "equipos-al-azar": "losowe-druzyny-lub-grupy",
     escribinos: "napisz-do-nas",
@@ -164,7 +164,7 @@ window.IM_RUTAS = {
     "preguntas-frecuentes": "najczestsze-pytania",
     "ruleta-de-nombres": "kolo-imion",
     "ruleta-si-o-no": "kolo-tak-lub-nie",
-    "sorteo-de-ganadores": "losowy-wybor-zwyciezcy",
+    "sorteo-de-ganadores": "losowanie-zwyciezcow",
     "terminos-y-condiciones": "regulamin"
   },
   pt: {
@@ -178,7 +178,7 @@ window.IM_RUTAS = {
     "preguntas-frecuentes": "perguntas-frequentes",
     "ruleta-de-nombres": "roda-dos-nomes",
     "ruleta-si-o-no": "roda-sim-ou-nao",
-    "sorteo-de-ganadores": "escolhedor-aleatorio-de-vencedores",
+    "sorteo-de-ganadores": "sorteio-de-vencedores",
     "terminos-y-condiciones": "termos-e-condicoes"
   },
   ru: {
@@ -198,7 +198,7 @@ window.IM_RUTAS = {
   sk: {
     "": "",
     "acerca-de": "o-rotamakk",
-    "amigo-invisible": "tajny-santa",
+    "amigo-invisible": "secret-santa",
     "codigo-abierto": "otvoreny-zdrojovy-kod",
     "equipos-al-azar": "nahodne-timy-alebo-skupiny",
     escribinos: "napiste-nam",
@@ -206,35 +206,35 @@ window.IM_RUTAS = {
     "preguntas-frecuentes": "caste-otazky",
     "ruleta-de-nombres": "koleso-mien",
     "ruleta-si-o-no": "koliesko-ano-alebo-nie",
-    "sorteo-de-ganadores": "nahodny-vyber-vitaza",
+    "sorteo-de-ganadores": "zrebovanie-vitazov",
     "terminos-y-condiciones": "obchodne-podmienky"
   },
   sv: {
     "": "",
     "acerca-de": "om-rotamakk",
-    "amigo-invisible": "hemliga-tomten",
+    "amigo-invisible": "secret-santa",
     "codigo-abierto": "oppen-kallkod",
     "equipos-al-azar": "slumpade-lag-eller-grupper",
     escribinos: "skriv-till-oss",
     "politica-de-privacidad": "integritetspolicy",
     "preguntas-frecuentes": "vanliga-fragor",
-    "ruleta-de-nombres": "namnens-hjul",
+    "ruleta-de-nombres": "namnhjul",
     "ruleta-si-o-no": "ja-eller-nej-hjul",
-    "sorteo-de-ganadores": "slumpmassig-vinnarvalare",
+    "sorteo-de-ganadores": "dra-vinnare",
     "terminos-y-condiciones": "villkor"
   },
   tr: {
     "": "",
     "acerca-de": "rotamakk-hakkinda",
-    "amigo-invisible": "gizli-noel-baba",
+    "amigo-invisible": "secret-santa",
     "codigo-abierto": "acik-kaynak",
     "equipos-al-azar": "rastgele-takimlar-veya-gruplar",
     escribinos: "bize-yazin",
     "politica-de-privacidad": "gizlilik-politikasi",
     "preguntas-frecuentes": "sik-sorulan-sorular",
-    "ruleta-de-nombres": "isimler-carki",
+    "ruleta-de-nombres": "isim-carki",
     "ruleta-si-o-no": "evet-ya-da-hayir-tekerlegi",
-    "sorteo-de-ganadores": "rastgele-kazanan-secici",
+    "sorteo-de-ganadores": "kazanan-cekilisi",
     "terminos-y-condiciones": "sartlar-ve-kosullar"
   },
   uk: {

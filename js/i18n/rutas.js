@@ -24,7 +24,7 @@ window.IM_RUTAS = {
     "preguntas-frecuentes": "haufige-fragen",
     "ruleta-de-nombres": "namensrad",
     "ruleta-si-o-no": "ja-oder-nein-rad",
-    "sorteo-de-ganadores": "gewinner-auslosen",
+    "sorteo-de-ganadores": "gewinnerverlosung",
     "terminos-y-condiciones": "nutzungsbedingungen"
   },
   en: {

@@ -21,7 +21,7 @@ window.IM_DIC = {
   'Nos alegra. Si creés que podemos mejorar algo, <a href="/es/escribinos/">podés escribirnos</a>.': 'Kami senang. Jika Anda pikir kami bisa memperbaiki sesuatu, <a href="/es/escribinos/">Anda bisa menulis kepada kami</a>.',
   "Dio un error": "Terjadi kesalahan",
   "El resultado no fue el que esperaba": "Hasilnya tidak seperti yang saya harapkan",
-  "Le faltó algo que necesitaba": "Tidak ada sesuatu yang saya butuhkan",
+  "Le faltó algo que necesitaba": "Ada yang saya butuhkan tetapi tidak tersedia",
   "Otra cosa": "Hal lain",
   "Dirección copiada": "Alamat disalin",
   "Código QR": "Kode QR",

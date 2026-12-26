@@ -52,7 +52,7 @@ window.IM_DIC = {
   "Código QR del resultado": "QR-Code des Ergebnisses",
   "Código QR del sorteo": "QR-Code der Verlosung",
   "Quitar a {0}": "{0} entfernen",
-  "Sorteo hecho: {0} participantes": "Verlosung durchgeführt: {0} Teilnehmer",
+  "Sorteo hecho: {0} participantes": "Verlosung durchgeführt: {0} Teilnehmende",
   "Ver mi resultado": "Mein Ergebnis ansehen",
   "Elegí a alguien": "Wählen Sie jemanden aus",
   Guardado: "Gespeichert",

@@ -6,7 +6,7 @@
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="ca-pub-1961541553388127" name="google-adsense-account"/>
 <title>Free online random winner picker — Rotamakk</title>
-<meta content="Draw one or more winners and runners-up from a list: names, emails or Instagram comments. Free, no sign-up, and nothing uploaded to any server." name="description"/>
+<meta content="Draw one or more winners and alternates from a list: names, emails or Instagram comments. Free, no sign-up, and nothing uploaded to any server." name="description"/>
 <link href="https://rota.thormakk.dev/random-winner-picker/" rel="canonical"/>
 <link rel="alternate" hreflang="cs" href="https://rota.thormakk.dev/cs/losovani-vitezu/"/>
 <link rel="alternate" hreflang="de" href="https://rota.thormakk.dev/de/gewinnerverlosung/"/>
@@ -32,9 +32,9 @@
 <link href="/img/icono.svg" rel="icon" type="image/svg+xml"/>
 <link as="font" crossorigin="" href="/fuentes/instrument-serif-latin-400-normal.woff2" rel="preload" type="font/woff2"/>
 <link as="font" crossorigin="" href="/fuentes/inter-latin-400-normal.woff2" rel="preload" type="font/woff2"/>
-<link href="/css/signomakk.css?v=50" rel="stylesheet"/>
-<link href="/css/generador.css?v=50" rel="stylesheet"/>
-<link href="/css/rota.css?v=50" rel="stylesheet"/>
+<link href="/css/signomakk.css?v=51" rel="stylesheet"/>
+<link href="/css/generador.css?v=51" rel="stylesheet"/>
+<link href="/css/rota.css?v=51" rel="stylesheet"/>
 <script>
 
 (function(){var d=document.documentElement;d.classList.add("js");setTimeout(function(){d.classList.add("armada")},4000);if(location.hostname==="rota.thormakk.dev")d.classList.add("produccion");try{if(localStorage.getItem("rotamakk-sin-anuncios")){d.classList.add("sin-anuncios");d.dataset.anuncio="ninguno"}}catch(e){}if(d.classList.contains("produccion")&&!d.classList.contains("sin-anuncios")&&!self.crossOriginIsolated){var a=document.createElement("script");a.async=true;a.crossOrigin="anonymous";a.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1961541553388127";document.head.appendChild(a)}var q=new URLSearchParams(location.search),t=q.get("tema");
@@ -55,7 +55,7 @@ if(t==="tinta"||t==="papel")d.dataset.tema=t;})();
 <rect class="ic-l" height="42" rx="3" stroke-width="2.6" width="34" x="0" y="0"></rect>
 <circle class="ic-p" cx="33" cy="1" r="4.894" stroke-width="1.915"></circle>
 </g></g></svg><span class="marca-texto" data-no-traducir="">Rota<i>makk</i></span></a>
-<nav aria-label="Main" class="nav">
+<nav aria-label="Main page" class="nav">
 <a class="nav-inicio" href="/">Home</a>
 <span class="par-centro"><button aria-controls="panel-herr" aria-expanded="false" class="nav-herr actual" id="boton-herr" type="button">Tools<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M6 9l6 6 6-6"></path></svg></button></span>
 <span class="nav-grupo"><a class="nav-faq" href="/faq/">FAQ</a></span>
@@ -70,7 +70,7 @@ if(t==="tinta"||t==="papel")d.dataset.tema=t;})();
 <main>
 <div id="vista-herramienta"><div class="envoltura h-cuerpo">
 <header class="h-cabeza"><div class="h-linea"><span></span><h1>Random winner picker</h1><span></span></div>
-<p class="bajada">Paste the list of participants and draw one or more winners, with runners-up. For raffles, contests and social media giveaways.</p></header>
+<p class="bajada">Paste the list of participants and draw one or more winners, with alternates. For raffles, contests and social media giveaways.</p></header>
 <div class="h-principal">
 <section aria-label="Random winner picker" class="gen"><div class="gen-datos"><div class="campo"><label for="g-lista">Participants</label><textarea id="g-lista" spellcheck="false">@ana.lopez
 @bruno_m
@@ -84,7 +84,7 @@ if(t==="tinta"||t==="papel")d.dataset.tema=t;})();
 <aside aria-label="Advertising" class="anuncio anuncio-franja-herr"><div><b data-medida="728 × 90"></b><small>Ad space 1</small></div></aside>
 </div>
 <aside aria-label="Options" class="h-opciones"><div class="desp" data-op="ganadores"><button aria-expanded="false" class="desp-boton" type="button"><span class="desp-texto"><span class="desp-rotulo">Winners</span> <span class="desp-valor">1</span></span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></button><ul class="desp-lista" hidden="" role="listbox"><li aria-selected="true" data-v="1" role="option">1</li><li aria-selected="false" data-v="2" role="option">2</li><li aria-selected="false" data-v="3" role="option">3</li><li aria-selected="false" data-v="4" role="option">4</li><li aria-selected="false" data-v="5" role="option">5</li><li aria-selected="false" data-v="6" role="option">6</li><li aria-selected="false" data-v="7" role="option">7</li><li aria-selected="false" data-v="8" role="option">8</li><li aria-selected="false" data-v="9" role="option">9</li><li aria-selected="false" data-v="10" role="option">10</li><li aria-selected="false" data-v="15" role="option">15</li><li aria-selected="false" data-v="20" role="option">20</li><li aria-selected="false" data-v="25" role="option">25</li><li aria-selected="false" data-v="50" role="option">50</li></ul></div><div class="desp" data-op="suplentes"><button aria-expanded="false" class="desp-boton" type="button"><span class="desp-texto"><span class="desp-rotulo">Alternates</span> <span class="desp-valor">0</span></span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></button><ul class="desp-lista" hidden="" role="listbox"><li aria-selected="true" data-v="0" role="option">0</li><li aria-selected="false" data-v="1" role="option">1</li><li aria-selected="false" data-v="2" role="option">2</li><li aria-selected="false" data-v="3" role="option">3</li><li aria-selected="false" data-v="4" role="option">4</li><li aria-selected="false" data-v="5" role="option">5</li></ul></div><div class="desp" data-op="repetidos"><button aria-expanded="false" class="desp-boton" type="button"><span class="desp-texto"><span class="desp-rotulo">Duplicates</span> <span class="desp-valor">Count once</span></span><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></button><ul class="desp-lista" hidden="" role="listbox"><li aria-selected="true" data-v="uno" role="option">Count once</li><li aria-selected="false" data-v="todos" role="option">Each entry counts</li></ul></div><aside aria-label="Advertising" class="anuncio anuncio-herr"><div><b data-medida="300 × 250"></b><small>Ad space 1</small></div></aside></aside>
-<div class="h-resto"><section class="h-sec"><h2>How to do it</h2><ol><li>Paste the list of participants, one per line: names, emails or comments copied from a post.</li><li>Choose how many winners and how many runners-up you want.</li><li>Tap “Draw”. The result shows the date, the time and the number of participants, so you can show it or post it.</li></ol></section><section class="te-sirvio" id="te-sirvio"><p>Thank you for using Rotamakk. Did it help? <button data-ts="si" type="button">Yes</button> · <button data-ts="no" type="button">No</button></p><div id="ts-respuesta"></div></section><section class="h-sec faq"><h2>FAQ</h2><details><summary>Is it really random?</summary><p>Yes. Every draw uses your browser's secure random number generator, the same one used to create passwords. No one can choose the result, not even Rotamakk.</p></details><details><summary>Can the same person win twice?</summary><p>No. Each participant is drawn at most once, among winners and runners-up.</p></details><details><summary>What are runners-up for?</summary><p>They replace a winner who can't receive the prize: if the winner doesn't reply in time, doesn't meet the conditions or turns it down, the prize goes to Runner-up 1, and if that doesn't work either, to Runner-up 2. They're drawn together with the winners, so the replacement is random too.</p></details><details><summary>What if someone commented several times?</summary><p>You choose: with “Count once”, each name takes part only once even if it appears several times; with “Each entry counts”, each line is one more chance.</p></details><details><summary>How do I show the result to the participants?</summary><p>Tap “Share the result”: it creates a link and a QR code that open a page with the date, the time, the number of participants, the winners and the runners-up. You can also copy it as text with “Copy the result”.</p></details><details><summary>Does it work for Instagram giveaways?</summary><p>Yes. Copy the comments from the post, paste them into the list and draw. Rotamakk doesn't connect to Instagram: it works with the list you paste.</p></details><details><summary>Is the list uploaded anywhere?</summary><p>No. Everything happens in your browser and the list never leaves your device.</p></details></section></div>
+<div class="h-resto"><section class="h-sec"><h2>How to do it</h2><ol><li>Paste the list of participants, one per line: names, emails or comments copied from a post.</li><li>Choose how many winners and how many alternates you want.</li><li>Tap “Draw”. The result shows the date, the time and the number of participants, so you can show it or post it.</li></ol></section><section class="te-sirvio" id="te-sirvio"><p>Thank you for using Rotamakk. Did it help? <button data-ts="si" type="button">Yes</button> · <button data-ts="no" type="button">No</button></p><div id="ts-respuesta"></div></section><section class="h-sec faq"><h2>FAQ</h2><details><summary>Is it really random?</summary><p>Yes. Every draw uses your browser's secure random number generator, the same one used to create passwords. No one can choose the result, not even Rotamakk.</p></details><details><summary>Can the same person win twice?</summary><p>No. Each participant is drawn at most once, among winners and alternates.</p></details><details><summary>What are alternates for?</summary><p>They replace a winner who can't receive the prize: if the winner doesn't reply in time, doesn't meet the conditions or turns it down, the prize goes to Alternate 1, and if that doesn't work either, to Alternate 2. They're drawn together with the winners, so the replacement is random too.</p></details><details><summary>What if someone commented several times?</summary><p>You choose: with “Count once”, each name takes part only once even if it appears several times; with “Each entry counts”, each line is one more chance.</p></details><details><summary>How do I show the result to the participants?</summary><p>Tap “Share the result”: it creates a link and a QR code that open a page with the date, the time, the number of participants, the winners and the alternates. You can also copy it as text with “Copy the result”.</p></details><details><summary>Does it work for Instagram giveaways?</summary><p>Yes. Copy the comments from the post, paste them into the list and draw. Rotamakk doesn't connect to Instagram: it works with the list you paste.</p></details><details><summary>Is the list uploaded anywhere?</summary><p>No. Everything happens in your browser and the list never leaves your device.</p></details></section></div>
 </div></div>
 </main>
 <footer class="pie">
@@ -99,12 +99,12 @@ if(t==="tinta"||t==="papel")d.dataset.tema=t;})();
 <span class="otras">Also from Thormakk: <a data-no-traducir="" href="https://folio.thormakk.dev/">Foliomakk</a> · <a data-no-traducir="" href="https://imago.thormakk.dev/">Imagomakk</a> · <a data-no-traducir="" href="https://signo.thormakk.dev/">Signomakk</a> · <a data-no-traducir="" href="https://verbo.thormakk.dev/">Verbomakk</a> · <a data-no-traducir="" href="https://audio.thormakk.dev/">Auremakk</a> · <a data-no-traducir="" href="https://calcu.thormakk.dev/">Calcumakk</a> · <a data-no-traducir="" href="https://keyarmor.thormakk.dev/">KeyArmor</a> · <a data-no-traducir="" href="https://keyarmordocs.thormakk.dev/">KeyArmor Docs</a></span>
 </div></div>
 </footer>
-<script src="/js/i18n/rutas.js?v=50"></script>
-<script src="/js/i18n/en.js?v=50"></script>
-<script src="/js/i18n.js?v=50"></script>
-<script src="/js/barra.js?v=50"></script>
-<script src="/js/comun.js?v=50"></script>
-<script src="/js/sitio.js?v=50"></script>
-<script src="/js/rota.js?v=50"></script>
+<script src="/js/i18n/rutas.js?v=51"></script>
+<script src="/js/i18n/en.js?v=51"></script>
+<script src="/js/i18n.js?v=51"></script>
+<script src="/js/barra.js?v=51"></script>
+<script src="/js/comun.js?v=51"></script>
+<script src="/js/sitio.js?v=51"></script>
+<script src="/js/rota.js?v=51"></script>
 </body>
 </html>
